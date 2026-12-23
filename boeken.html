@@ -137,6 +137,13 @@ nav a:hover{background-size:100% 1px}
 .packs h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
 .packs p{font-size:15px;color:var(--ink-2);text-wrap:pretty}
 .packs a{margin-top:auto;padding-top:8px;font-size:15px;font-weight:500;justify-self:start;align-self:flex-start}
+.rvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px var(--gap)}
+.rvs figure,.rvs blockquote{margin:0}.rvs figure{display:grid;align-content:start;gap:14px}.rvs figure:first-child{grid-column:1/-1}
+.rvs blockquote p{font-size:clamp(17px,1.35vw,20px);line-height:1.45;letter-spacing:-.01em;text-wrap:pretty}
+.rvs figure:first-child blockquote p{max-width:46ch;font-size:clamp(20px,2vw,28px);line-height:1.3;letter-spacing:-.02em}
+.rvs figcaption{display:grid;gap:3px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-3)}.rvs figcaption b{font-weight:500;color:var(--ink)}
+.rvs .after{grid-column:1/-1;margin-top:0;font-size:15px}
+@media (max-width:640px){.rvs{grid-template-columns:1fr}}
 .intro,.after{max-width:62ch;color:var(--ink-2);text-wrap:pretty}
 .intro{margin-bottom:20px}
 .after{margin-top:24px}

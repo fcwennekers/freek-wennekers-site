@@ -1,9 +1,9 @@
 # Werkafspraken voor deze site
 
-- Statische site: homepage `index.html` plus dienstpagina's, pagina's voor makelaars, plaatspagina's (Amsterdam, Amstelveen) en `/boeken`, live via Vercel vanaf `main`. Zie `README.md`.
+- Statische site: homepage `index.html` plus dienstpagina's, pagina's voor makelaars, plaatspagina's (Haarlem, Amsterdam, Amstelveen), een checklist voor verkopers en `/boeken`, live via Vercel vanaf `main`. Zie `README.md`.
 - De dienstpagina's (`vastgoedvideo.html`, `dronefotografie.html`, `360-graden-tour.html`, `nen-2580-meetrapport.html`),
   en alle pagina's uit `PAGES2` (onder meer `voor-makelaars`, `hoger-op-funda`, `plattegrond-laten-maken`,
-  `nieuwbouw`, `woningfotografie-amsterdam`, `vastgoedfotograaf-amstelveen`, `boeken`) worden gemaakt door `node tools/build-pages.mjs`;
+  `nieuwbouw`, `vastgoedfotograaf-haarlem`, `woning-klaarmaken-voor-fotos`, `woningfotografie-amsterdam`, `vastgoedfotograaf-amstelveen`, `boeken`) worden gemaakt door `node tools/build-pages.mjs`;
   pas de tekst daar aan, niet in de .html-bestanden.
 - Geen prijzen op de site (ook niet in JSON-LD). Freek maakt geen WWS-puntentellingen; noem die niet als dienst. Pakketten (zoals op Freeks tarievenlijst): Basis (foto’s + NEN 2580), Compleet (+ video en 360°-tour) en Alleen foto’s; in het formulier ook Overig, en als extra’s 360°-tour, dronefoto’s, dronevideo, detailfoto’s en sleutelservice (geen Verhuur-pakket, geen schemerfoto’s als extra).
 - Het boekformulier (`/boeken`, noindex) verstuurt direct via Web3Forms naar Freeks Gmail (sleutel `W3F_KEY` in build-pages.mjs; bij een fout valt het terug op het mailprogramma) en zoekt de woonoppervlakte op in de BAG (PDOK).
@@ -18,3 +18,5 @@
 - Belangrijke tekst hoort in de HTML zelf, niet alleen in JavaScript: AI-crawlers voeren geen JavaScript uit.
 - Nieuwe pagina's en portfoliofoto's ook in `sitemap.xml` zetten.
 - Geen verzonnen gegevens: geen adres, openingstijden, reviews of klantnamen zonder bevestiging van Freek.
+- Reviews staan op de homepage (`index.html`) en, met dezelfde tekst, in `REVIEWS` in build-pages.mjs. Geen sterren of `aggregateRating` in de JSON-LD.
+- Verdeling van zoekwoorden: `vastgoedfotograaf-haarlem` is voor "vastgoedfotograaf Haarlem", `voor-makelaars` voor "fotograaf voor makelaars". Geef ze niet dezelfde titel.

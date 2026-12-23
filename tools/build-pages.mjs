@@ -46,7 +46,7 @@ const PAGES = [
       'Als je wilt dronebeelden van de woning, de tuin en de omgeving.',
       'Alles binnen 3 werkdagen, samen met de foto’s.'],
     qa: [['Waarom een video naast foto’s?', 'Een video laat zien hoe de ruimtes in elkaar overlopen en hoe het licht door de woning valt. Op losse foto’s is dat lastiger te zien. Een video telt ook mee voor een complete presentatie: zie <a class="ul" href="/hoger-op-funda">hoger op Funda</a>.'],
-      ['Kan de video in dezelfde afspraak als de foto’s?', 'Ja. Foto’s, video, dronebeelden, een 360°-tour en het meetrapport maak ik in één afspraak. De woning hoeft dus maar één keer opgeruimd en klaargezet te worden. Zo werk ik <a class="ul" href="/voor-makelaars">voor makelaars</a>.'],
+      ['Kan de video in dezelfde afspraak als de foto’s?', 'Ja. Foto’s, video, dronebeelden, een 360°-tour en het meetrapport maak ik in één afspraak. De woning hoeft dus maar één keer opgeruimd en <a class="ul" href="/woning-klaarmaken-voor-fotos">klaargezet</a> te worden. Zo werk ik <a class="ul" href="/voor-makelaars">voor makelaars</a>.'],
       ['Kan de video op Funda?', 'Ja, vanaf pakket Zilver kan de makelaar een video toevoegen. Volgens <a class="ul" href="https://www.funda.nl/voormakelaars/artikel-makelaar/het-belang-van-een-volledige-presentatie/" target="_blank" rel="noopener">Funda</a> worden woningvideo’s daar gemiddeld voor 78% uitgekeken. Zoekers gebruiken ze om de sfeer te ervaren en te bepalen of ze willen bezichtigen.'],
       ['Waarom ook een staande versie?', 'Op een telefoon vult staand beeld het hele scherm. Daarom krijg je naast de liggende video ook een staande versie.']],
     thumbs: [['egelantiersstraat-03', 'Egelantiersstraat, Amsterdam', 'Woonkamer met vide in een grachtenpand aan de Egelantiersstraat'],
@@ -65,7 +65,7 @@ const PAGES = [
       'Dronebeelden in de woningvideo, liggend en staand.',
       'Alles binnen 3 werkdagen, samen met de andere foto’s.'],
     qa: [['Wanneer hebben dronebeelden meerwaarde?', 'Bij vrijstaande woningen en villa’s, zoals deze in <a class="ul" href="/vastgoedfotograaf-amstelveen">Amstelveen</a>, bij woningen aan het water of met een grote tuin, en overal waar de ligging een verkoopargument is.'],
-      ['Mag je overal met een drone vliegen?', 'Nee. Rond Schiphol gelden strenge regels voor drones, en die verschillen per plek, ook in Haarlem en <a class="ul" href="/woningfotografie-amsterdam">Amsterdam</a>. Per adres bekijk ik vooraf wat er mogelijk is.'],
+      ['Mag je overal met een drone vliegen?', 'Nee. Rond Schiphol gelden strenge regels voor drones, en die verschillen per plek, ook in <a class="ul" href="/vastgoedfotograaf-haarlem">Haarlem</a> en <a class="ul" href="/woningfotografie-amsterdam">Amsterdam</a>. Per adres bekijk ik vooraf wat er mogelijk is.'],
       ['Wat is er sinds 26 november 2026 veranderd rond Schiphol?', 'Het luchtruim rond de luchthaven is verdeeld in zones. In sommige zones mag een drone vliegen zonder toestemming vooraf van de luchtverkeersleiding. Dichter bij de luchthaven en de start- en landingsroutes blijven de voorwaarden strenger. Bron: <a class="ul" href="https://www.lvnl.nl/diensten/drone-aanvragen-in-ctrs-per-26-november-2026" target="_blank" rel="noopener">LVNL</a>.'],
       ['Mag een makelaar een drone gebruiken?', 'Ja, als de vlucht aan de regels voldoet. Wie een drone met camera heeft, moet zich bij de <a class="ul" href="https://www.rdw.nl/drone/exploitantnummer-aanvragen" target="_blank" rel="noopener">RDW</a> registreren als exploitant, en rond vliegvelden gelden aparte zones.'],
       ['Kan het samen met foto’s en video?', 'Ja. Dronebeelden maak ik in dezelfde afspraak als de foto’s en de <a class="ul" href="/vastgoedvideo">woningvideo</a>, en ze kunnen ook in die video.']],
@@ -385,6 +385,13 @@ const PACKAGES = [
   { id: 'alles', name: 'Compleet', text: 'Alles uit Basis, plus video (liggend en staand) en een 360°-tour.', short: 'Basis plus video en een 360°-tour' },
   { id: 'fotos', name: 'Alleen foto’s', text: 'Interieur- en exterieurfoto’s, zelf nabewerkt en klaar voor Funda. Voor als je al een inmeter of plattegrond hebt.', short: 'Foto’s, zonder inmeten' },
 ];
+const GOOGLE = 'https://www.google.com/maps?cid=1004552734545615995';
+// zelfde reviews als op de homepage; niets toevoegen zonder bevestiging van Freek
+const REVIEWS = [
+  ['We hebben de samenwerking met deze fotograaf altijd als ontzettend prettig ervaren. Zijn stijl en bewerkingen zijn prachtig, en ook de planning en communicatie verlopen altijd heel fijn en soepel. Hij denkt goed mee, komt afspraken na en zorgt voor een ontspannen sfeer. Absoluut een aanrader!', 'Steven van der Weijden', 'Beëdigd makelaar o.g., Ramón Mossel Makelaardij'],
+  ['Goede ervaringen met Freek, vriendelijk, kundig en denkt goed mee.', 'Judith Lezer', 'Ramón Mossel Makelaardij · via Google'],
+  ['Perfecte totaaloplossing. Vakkundig op beeld gezet.', 'Nemo Kanne', 'Via Google'],
+];
 const EXTRAS = [
   { name: '360°-tour', text: 'Interactieve rondleiding door de woning, geschikt voor Funda. Zit al in Compleet.', not: 'alles' },
   { name: 'Dronefoto’s', text: 'Luchtfoto’s van woning, tuin en omgeving.' },
@@ -427,11 +434,14 @@ const PAGES2 = [
         'Een [360°-tour](/360-graden-tour), waarin kopers zelf door de woning lopen.',
         'Een [NEN 2580-meetrapport](/nen-2580-meetrapport) met 2D- en 3D-plattegrond.',
         'Alles binnen 3 werkdagen na de opname, in één downloadlink.'] },
+      { kind: 'reviews', id: 'ervaringen', label: 'Ervaringen' },
       { kind: 'packs', id: 'pakketten', label: 'Pakketten' },
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Werk je alleen in Haarlem?', 'Nee. Vanuit Haarlem werk ik ook in Heemstede, Bloemendaal, Zandvoort, Velsen, Haarlemmermeer, [Amsterdam](/woningfotografie-amsterdam) en [Amstelveen](/vastgoedfotograaf-amstelveen).'],
-        ['Voor wie werk je?', 'Voor makelaars, ontwikkelaars en particuliere verkopers. De afspraak plan ik direct met de verkoper.'],
+        ['Voor wie werk je?', 'Voor [makelaars](/voor-makelaars), [ontwikkelaars](/nieuwbouw) en particuliere verkopers. De afspraak plan ik direct met de verkoper.'],
         ['Kan er in Haarlem een drone vliegen?', 'Dat verschilt per adres. Ik bekijk vooraf welke regels er gelden en wat er mogelijk is. Meer over de regels staat bij [dronefotografie](/dronefotografie).'],
+        ['Wat kost een vastgoedfotograaf in Haarlem?', 'Dat hangt af van het pakket en van wat je erbij wilt, zoals dronebeelden of een 360°-tour. Stuur het adres en wat je nodig hebt, dan krijg je een vrijblijvende offerte op maat.'],
+        ['Hoe maak ik mijn woning klaar voor de foto’s?', 'Ruim op, maak de ramen schoon en laat het licht binnen. In de [checklist voor verkopers](/woning-klaarmaken-voor-fotos) staat per ruimte wat je kunt doen.'],
         ['Hoe snel heb ik alles?', 'Binnen 3 werkdagen na de opname, ook het meetrapport.']] },
       { kind: 'places', id: 'buurt', label: 'Ook in de buurt' },
       { kind: 'services', id: 'diensten', label: 'Diensten' },
@@ -465,7 +475,7 @@ const PAGES2 = [
         'Alles binnen 3 werkdagen na de opname, in één downloadlink.'] },
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Kom je voor een opname naar Amsterdam?', 'Ja. Vanuit Haarlem werk ik in heel Amsterdam, en ook in [Amstelveen](/vastgoedfotograaf-amstelveen) en Abcoude.'],
-        ['Werk je ook voor particuliere verkopers?', 'Ja. Ik werk voor makelaars, ontwikkelaars en particuliere verkopers. Verkoop je de woning zelf, dan boek je de opname gewoon [online](/boeken).'],
+        ['Werk je ook voor particuliere verkopers?', 'Ja. Ik werk voor makelaars, ontwikkelaars en particuliere verkopers. Verkoop je de woning zelf, dan boek je de opname gewoon [online](/boeken). Hoe je de woning klaarzet, staat in de [checklist](/woning-klaarmaken-voor-fotos).'],
         ['Tellen een dakterras, balkon of berging mee als woonoppervlakte?', 'Nee. Volgens de [meetinstructie](https://www.nvm.nl/wonen/verkopen/meetinstructie/) zijn een dakterras en een balkon gebouwgebonden buitenruimte. Een losse berging buiten de woning is externe bergruimte. Ze worden apart gemeten. Meer staat bij [NEN 2580 inmeten](/nen-2580-meetrapport).'],
         ['Hoe snel heb ik de foto’s en het meetrapport?', 'Binnen 3 werkdagen na de opname. Alles komt tegelijk, in één downloadlink.'],
         ['Plan je de afspraak zelf met de verkoper?', 'Ja. Geef het adres en het telefoonnummer van de verkoper door, dan plan ik de afspraak zelf.'],
@@ -476,9 +486,9 @@ const PAGES2 = [
   },
   {
     slug: 'voor-makelaars', crumb: 'Voor makelaars',
-    title: 'Vastgoedfotograaf voor makelaars in Haarlem | Freek Wennekers',
-    description: 'Vastgoedfotograaf voor makelaars in Haarlem, Amsterdam en omstreken: foto’s, video, 360°-tour en NEN 2580-meetrapport in één afspraak, binnen 3 werkdagen.',
-    h1: 'Vastgoedfotograaf voor makelaars: één afspraak, alles binnen 3 werkdagen.',
+    title: 'Fotograaf voor makelaars · Haarlem en Amsterdam | Freek Wennekers',
+    description: 'Vaste fotograaf voor makelaars in Haarlem, Amsterdam en omstreken: foto’s, video, 360°-tour en NEN 2580-meetrapport in één afspraak, binnen 3 werkdagen.',
+    h1: 'Fotograaf voor makelaars: één afspraak, alles binnen 3 werkdagen.',
     lead: 'Foto’s, video liggend en staand, een 360°-tour en het NEN 2580-meetrapport met 2D- en 3D-plattegrond maak ik in één afspraak. Ik plan direct met de verkoper, en binnen 3 werkdagen na de opname staat alles klaar, ook het meetrapport.',
     facts: ['Ruim 2.400 woningen gefotografeerd', 'Eén vaste fotograaf en stijl', 'Echte foto’s, kloppende maten'],
     hero: ['larikslaan-01', 'Moderne villa aan de Larikslaan in Amsterdam bij schemering'],
@@ -505,12 +515,14 @@ const PAGES2 = [
       { kind: 'text', id: 'echt', label: 'Echte foto’s, kloppende maten', paras: [
         'Licht, kleur en lijnen bewerk ik. Aan de woning zelf verander ik niets. Virtual staging doe ik alleen op verzoek, apart en duidelijk als bewerkt aangegeven.',
         'De woning meet ik in volgens NEN 2580, dus de vierkante meters in je advertentie kloppen. Waarom dat voor makelaars telt, lees je bij [NEN 2580 inmeten](/nen-2580-meetrapport).'] },
+      { kind: 'reviews', id: 'ervaringen', label: 'Ervaringen' },
       { kind: 'packs', id: 'pakketten', label: 'Pakketten' },
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Hoe snel lever je op?', 'Binnen 3 werkdagen na de opname, ook het meetrapport. Alles komt tegelijk, in één downloadlink met vaste mapnamen.'],
         ['Moet ik zelf bij de opname zijn?', 'Nee. Ik plan de afspraak direct met de verkoper. Met de sleutelservice haal ik de sleutel op en breng ik hem terug.'],
         ['Hoe bereidt de verkoper zich voor?', 'Stuur de checklist [woning klaarmaken voor de foto’s](/woning-klaarmaken-voor-fotos) door. Daarop staat per ruimte wat er klaar moet zijn.'],
-        ['In welke plaatsen werk je?', 'Vanuit Haarlem werk ik in Haarlem, Heemstede, Bloemendaal, Zandvoort, Velsen, Haarlemmermeer, Amsterdam, Amstelveen en Abcoude.'],
+        ['Wat kost een fotograaf voor makelaars?', 'Dat hangt af van het pakket en van wat je erbij wilt, zoals dronebeelden of een 360°-tour. Stuur het adres en wat je nodig hebt, dan krijg je een vrijblijvende offerte op maat.'],
+        ['In welke plaatsen werk je?', 'In [Haarlem](/vastgoedfotograaf-haarlem), Heemstede, Bloemendaal, Zandvoort, Velsen, Haarlemmermeer, [Amsterdam](/woningfotografie-amsterdam), [Amstelveen](/vastgoedfotograaf-amstelveen) en Abcoude.'],
         ['Kan de plattegrond los op Funda?', 'Ja. Je krijgt de 2D- en 3D-plattegronden als losse bestanden, zodat ze niet tussen de foto’s staan. Bij [hoger op Funda](/hoger-op-funda) lees je waarom dat telt.']] },
       { kind: 'services', id: 'diensten', label: 'Diensten' },
       { kind: 'places', id: 'werkgebied', label: 'Werkgebied' },
@@ -652,7 +664,7 @@ const PAGES2 = [
       { kind: 'packs', id: 'pakketten', label: 'Pakketten' },
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Kom je voor een opname naar Amstelveen?', 'Ja. Vanuit Haarlem werk ik in heel Amstelveen, en ook in [Amsterdam](/woningfotografie-amsterdam) en Abcoude.'],
-        ['Werk je ook voor particuliere verkopers?', 'Ja. Ik werk voor makelaars, ontwikkelaars en particuliere verkopers. Verkoop je de woning zelf, dan boek je de opname gewoon [online](/boeken).'],
+        ['Werk je ook voor particuliere verkopers?', 'Ja. Ik werk voor makelaars, ontwikkelaars en particuliere verkopers. Verkoop je de woning zelf, dan boek je de opname gewoon [online](/boeken). Hoe je de woning klaarzet, staat in de [checklist](/woning-klaarmaken-voor-fotos).'],
         ['Kan er in Amstelveen een drone vliegen?', 'Amstelveen ligt dicht bij Schiphol. Daar gelden strenge regels voor drones, dus per adres bekijk ik vooraf wat er mogelijk is. Meer over de regels staat bij [dronefotografie](/dronefotografie).'],
         ['Hoe snel heb ik alles?', 'Binnen 3 werkdagen na de opname, ook het meetrapport.']] },
       { kind: 'places', id: 'buurt', label: 'Ook in de buurt' },
@@ -741,6 +753,13 @@ const CSS2 = `
 .packs h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
 .packs p{font-size:15px;color:var(--ink-2);text-wrap:pretty}
 .packs a{margin-top:auto;padding-top:8px;font-size:15px;font-weight:500;justify-self:start;align-self:flex-start}
+.rvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px var(--gap)}
+.rvs figure,.rvs blockquote{margin:0}.rvs figure{display:grid;align-content:start;gap:14px}.rvs figure:first-child{grid-column:1/-1}
+.rvs blockquote p{font-size:clamp(17px,1.35vw,20px);line-height:1.45;letter-spacing:-.01em;text-wrap:pretty}
+.rvs figure:first-child blockquote p{max-width:46ch;font-size:clamp(20px,2vw,28px);line-height:1.3;letter-spacing:-.02em}
+.rvs figcaption{display:grid;gap:3px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-3)}.rvs figcaption b{font-weight:500;color:var(--ink)}
+.rvs .after{grid-column:1/-1;margin-top:0;font-size:15px}
+@media (max-width:640px){.rvs{grid-template-columns:1fr}}
 .intro,.after{max-width:62ch;color:var(--ink-2);text-wrap:pretty}
 .intro{margin-bottom:20px}
 .after{margin-top:24px}
@@ -899,6 +918,10 @@ ${s.items.map(([f, alt, name, where, t]) => `      <li><a href="/#werk"><div cla
     case 'packs': return section(s.id, s.label, `    <ul class="packs">
 ${PACKAGES.map(k => `      <li><h3>${k.name}</h3><p>${k.text}</p><a class="ul" href="/boeken?pakket=${k.id}">Boek ${k.name}</a></li>`).join('\n')}
     </ul>`);
+    case 'reviews': return section(s.id, s.label, `    <div class="rvs">
+${REVIEWS.map(([t, n, w]) => `      <figure><blockquote><p>“${t}”</p></blockquote><figcaption><b>${n}</b><span>${w}</span></figcaption></figure>`).join('\n')}
+      <p class="after">Gemiddeld 5,0 op <a class="ul" href="${GOOGLE}" target="_blank" rel="noopener">Google</a>.</p>
+    </div>`);
     case 'services': return section(s.id, s.label, `    <ul class="svcs">
 ${SERVICES2.filter(x => x.href !== `/${p.slug}` && ROUTES.has(x.href)).map(x => `      <li><a class="ul" href="${x.href}">${x.name}</a><p>${x.text}</p></li>`).join('\n')}
     </ul>`);
