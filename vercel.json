@@ -21,8 +21,7 @@
       "destination": "/index.md",
       "permanent": false
     },
-    { "source": "/360-tour", "destination": "/360-graden-tour", "permanent": true },
-    { "source": "/vastgoedfotograaf-haarlem", "destination": "/", "permanent": false }
+    { "source": "/360-tour", "destination": "/360-graden-tour", "permanent": true }
   ],
   "headers": [
     {

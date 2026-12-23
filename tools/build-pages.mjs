@@ -403,6 +403,41 @@ const SERVICES2 = [...SERVICES,
 
 const PAGES2 = [
   {
+    slug: 'vastgoedfotograaf-haarlem', crumb: 'Vastgoedfotograaf Haarlem',
+    title: 'Vastgoedfotograaf Haarlem · Woningfotografie | Freek Wennekers',
+    description: 'Vastgoedfotograaf in Haarlem: foto’s, video, 360°-tour en NEN 2580-meetrapport met plattegrond in één afspraak. Voor makelaars, binnen 3 werkdagen klaar.',
+    h1: 'Vastgoedfotograaf in Haarlem, van herenhuis tot stadsappartement.',
+    lead: 'Haarlem is mijn thuisbasis. Als vastgoedfotograaf en woningfotograaf werk ik in de hele stad. Foto’s, video, een 360°-tour en het NEN 2580-meetrapport maak ik in één afspraak, en binnen 3 werkdagen na de opname heb je alles.',
+    facts: ['Ruim 2.400 woningen gefotografeerd', 'Eén vaste fotograaf en stijl', 'Echte foto’s, kloppende maten'],
+    hero: ['schotersingel-07', 'Woonkamer met erker in een herenhuis aan de Schotersingel in Haarlem'],
+    place: { type: 'City', name: 'Haarlem' },
+    service: 'Vastgoedfotografie in Haarlem', serviceType: 'Woningfotografie, vastgoedvideo, 360°-tour en NEN 2580-meetrapport',
+    sections: [
+      { kind: 'projects', id: 'woningen', label: 'Een woning in Haarlem', items: [
+        ['schotersingel-61', 'Voorgevel van een herenhuis uit 1906 aan de Schotersingel in Haarlem', 'Schotersingel 67E', 'Haarlem', 'Woning in een herenhuis uit 1906, aan de singel.'],
+        ['schotersingel-11', 'Erker met uitzicht op het water aan de Schotersingel in Haarlem', 'Schotersingel 67E', 'Haarlem', 'De erker, met uitzicht op het groen en het water.'],
+        ['schotersingel-07', 'Woonkamer met erker in een herenhuis aan de Schotersingel in Haarlem', 'Schotersingel 67E', 'Haarlem', 'De woonkamer, met het licht uit de erker.']] },
+      { kind: 'text', id: 'haarlem', label: 'In Haarlem', paras: [
+        'In Haarlem staan veel oudere woningen: herenhuizen, bovenwoningen en jaren-dertigwoningen, vaak met een erker, glas-in-lood of paneeldeuren. Ik laat de ruimte en het licht zien, en de details die een woning haar karakter geven.',
+        'Licht, kleur en lijnen bewerk ik. Aan de woning zelf verander ik niets: echte foto’s, kloppende maten.',
+        'In dezelfde afspraak meet ik de woning in volgens NEN 2580. Je krijgt het [meetrapport](/nen-2580-meetrapport) met een [2D- en 3D-plattegrond](/plattegrond-laten-maken).'] },
+      { kind: 'list', id: 'krijgt', label: 'Wat je krijgt', items: [
+        'Foto’s van interieur, exterieur en details, klaar voor Funda.',
+        '[Video](/vastgoedvideo), liggend en staand.',
+        'Een [360°-tour](/360-graden-tour), waarin kopers zelf door de woning lopen.',
+        'Een [NEN 2580-meetrapport](/nen-2580-meetrapport) met 2D- en 3D-plattegrond.',
+        'Alles binnen 3 werkdagen na de opname, in één downloadlink.'] },
+      { kind: 'packs', id: 'pakketten', label: 'Pakketten' },
+      { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
+        ['Werk je alleen in Haarlem?', 'Nee. Vanuit Haarlem werk ik ook in Heemstede, Bloemendaal, Zandvoort, Velsen, Haarlemmermeer, [Amsterdam](/woningfotografie-amsterdam) en [Amstelveen](/vastgoedfotograaf-amstelveen).'],
+        ['Voor wie werk je?', 'Voor makelaars, ontwikkelaars en particuliere verkopers. De afspraak plan ik direct met de verkoper.'],
+        ['Kan er in Haarlem een drone vliegen?', 'Dat verschilt per adres. Ik bekijk vooraf welke regels er gelden en wat er mogelijk is. Meer over de regels staat bij [dronefotografie](/dronefotografie).'],
+        ['Hoe snel heb ik alles?', 'Binnen 3 werkdagen na de opname, ook het meetrapport.']] },
+      { kind: 'places', id: 'buurt', label: 'Ook in de buurt' },
+      { kind: 'services', id: 'diensten', label: 'Diensten' },
+    ],
+  },
+  {
     slug: 'woningfotografie-amsterdam', crumb: 'Woningfotografie Amsterdam',
     title: 'Vastgoedfotograaf Amsterdam · Woningfotografie | Freek Wennekers',
     description: 'Vastgoedfotograaf in Amsterdam: foto’s, video, 360°-tour en NEN 2580-meetrapport in één afspraak. Van Jordaanpand tot villa, binnen 3 werkdagen klaar.',
@@ -474,6 +509,7 @@ const PAGES2 = [
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Hoe snel lever je op?', 'Binnen 3 werkdagen na de opname, ook het meetrapport. Alles komt tegelijk, in één downloadlink met vaste mapnamen.'],
         ['Moet ik zelf bij de opname zijn?', 'Nee. Ik plan de afspraak direct met de verkoper. Met de sleutelservice haal ik de sleutel op en breng ik hem terug.'],
+        ['Hoe bereidt de verkoper zich voor?', 'Stuur de checklist [woning klaarmaken voor de foto’s](/woning-klaarmaken-voor-fotos) door. Daarop staat per ruimte wat er klaar moet zijn.'],
         ['In welke plaatsen werk je?', 'Vanuit Haarlem werk ik in Haarlem, Heemstede, Bloemendaal, Zandvoort, Velsen, Haarlemmermeer, Amsterdam, Amstelveen en Abcoude.'],
         ['Kan de plattegrond los op Funda?', 'Ja. Je krijgt de 2D- en 3D-plattegronden als losse bestanden, zodat ze niet tussen de foto’s staan. Bij [hoger op Funda](/hoger-op-funda) lees je waarom dat telt.']] },
       { kind: 'services', id: 'diensten', label: 'Diensten' },
@@ -620,6 +656,41 @@ const PAGES2 = [
         ['Kan er in Amstelveen een drone vliegen?', 'Amstelveen ligt dicht bij Schiphol. Daar gelden strenge regels voor drones, dus per adres bekijk ik vooraf wat er mogelijk is. Meer over de regels staat bij [dronefotografie](/dronefotografie).'],
         ['Hoe snel heb ik alles?', 'Binnen 3 werkdagen na de opname, ook het meetrapport.']] },
       { kind: 'places', id: 'buurt', label: 'Ook in de buurt' },
+      { kind: 'services', id: 'diensten', label: 'Diensten' },
+    ],
+  },
+  {
+    slug: 'woning-klaarmaken-voor-fotos', crumb: 'Woning klaarmaken',
+    title: 'Woning klaarmaken voor de foto’s: checklist | Freek Wennekers',
+    description: 'Checklist voor verkopers: zo maak je je huis klaar voor de fotograaf. Per ruimte, voor buiten, en waar je op let bij video, 360°-tour en inmeten.',
+    h1: 'Je woning klaarmaken voor de foto’s: de checklist.',
+    lead: 'Komt de fotograaf langs voor de verkoop van je huis? Met deze lijst staat alles klaar. Je hoeft niet te verbouwen: opruimen, schoonmaken en licht binnenlaten doen het meeste.',
+    hero: ['schotersingel-07', 'Opgeruimde woonkamer met ronde erker aan de Schotersingel in Haarlem'],
+    sections: [
+      { kind: 'list', id: 'overal', label: 'In elke ruimte', items: [
+        'Ruim op wat je niet elke dag nodig hebt. Hoe minder er staat, hoe groter de ruimte lijkt.',
+        'Haal weg wat je liever niet online ziet: familiefoto’s, post, agenda’s en medicijnen.',
+        'Maak de ramen schoon en doe gordijnen en jaloezieën open.',
+        'Controleer of alle lampen werken.',
+        'Berg snoeren, wasrekken, prullenbakken en speelgoed op.'] },
+      { kind: 'list', id: 'ruimtes', label: 'Per ruimte', items: [
+        'Woonkamer: kussens recht, tafel leeg, hooguit een plant of een paar boeken.',
+        'Keuken: aanrecht leeg, vaatwasser dicht, theedoeken en magneten weg.',
+        'Badkamer: douchespullen en tandenborstels uit het zicht, schone handdoeken, wc-bril dicht.',
+        'Slaapkamer: bed strak opgemaakt, nachtkastjes leeg, niets onder het bed dat je ziet.',
+        'Hal: jassen en schoenen weg.'] },
+      { kind: 'list', id: 'buiten', label: 'Buiten', items: [
+        'Zet auto’s, fietsen en containers uit het zicht, ook voor de deur.',
+        'Maai het gras en veeg het terras en het pad.',
+        'Zet tuinmeubels netjes neer en berg tuinslang en gereedschap op.'] },
+      { kind: 'text', id: 'meer', label: 'Bij video, 360°-tour en inmeten', paras: [
+        'Bij een [360°-tour](/360-graden-tour) is de hele ruimte te zien, dus ook de hoek achter de deur. Verplaats spullen daarom niet van de ene kamer naar de andere, maar zet ze in een kast, de berging of de auto.',
+        'Wordt de woning ook [ingemeten](/nen-2580-meetrapport)? Zorg dan dat elke ruimte bereikbaar is, ook de zolder, de kelder en de berging, en leg de sleutels klaar.'] },
+      { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
+        ['Moet mijn huis leeg zijn voor de foto’s?', 'Nee. Een bewoond huis mag er bewoond uitzien. Het gaat erom dat de ruimte opvalt, en niet de spullen.'],
+        ['Wat doe ik met huisdieren?', 'Laat ze tijdens de opname bij voorkeur ergens anders. Berg ook manden en voerbakken op.'],
+        ['Worden rommel of gebreken weggewerkt?', 'Nee. Licht, kleur en lijnen bewerk ik, maar aan de woning zelf verander ik niets. Wat er staat, komt op de foto.'],
+        ['Wanneer zijn de foto’s klaar?', 'Binnen 3 werkdagen na de opname. Ze gaan met de rest van het materiaal in één downloadlink naar wie de opname heeft geboekt.']] },
       { kind: 'services', id: 'diensten', label: 'Diensten' },
     ],
   },
