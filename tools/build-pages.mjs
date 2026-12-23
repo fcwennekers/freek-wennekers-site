@@ -475,6 +475,7 @@ const PAGES2 = [
         'Alles binnen 3 werkdagen na de opname, in één downloadlink.'] },
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Kom je voor een opname naar Amsterdam?', 'Ja. Vanuit Haarlem werk ik in heel Amsterdam, en ook in [Amstelveen](/vastgoedfotograaf-amstelveen) en Abcoude.'],
+        ['Wat kost een vastgoedfotograaf in Amsterdam?', 'Dat hangt af van het pakket en van wat je erbij wilt, zoals dronebeelden of een 360°-tour. Stuur het adres en wat je nodig hebt, dan krijg je een vrijblijvende offerte op maat.'],
         ['Werk je ook voor particuliere verkopers?', 'Ja. Ik werk voor makelaars, ontwikkelaars en particuliere verkopers. Verkoop je de woning zelf, dan boek je de opname gewoon [online](/boeken). Hoe je de woning klaarzet, staat in de [checklist](/woning-klaarmaken-voor-fotos).'],
         ['Tellen een dakterras, balkon of berging mee als woonoppervlakte?', 'Nee. Volgens de [meetinstructie](https://www.nvm.nl/wonen/verkopen/meetinstructie/) zijn een dakterras en een balkon gebouwgebonden buitenruimte. Een losse berging buiten de woning is externe bergruimte. Ze worden apart gemeten. Meer staat bij [NEN 2580 inmeten](/nen-2580-meetrapport).'],
         ['Hoe snel heb ik de foto’s en het meetrapport?', 'Binnen 3 werkdagen na de opname. Alles komt tegelijk, in één downloadlink.'],
@@ -664,6 +665,7 @@ const PAGES2 = [
       { kind: 'packs', id: 'pakketten', label: 'Pakketten' },
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Kom je voor een opname naar Amstelveen?', 'Ja. Vanuit Haarlem werk ik in heel Amstelveen, en ook in [Amsterdam](/woningfotografie-amsterdam) en Abcoude.'],
+        ['Wat kost een vastgoedfotograaf in Amstelveen?', 'Dat hangt af van het pakket en van wat je erbij wilt, zoals dronebeelden of een 360°-tour. Stuur het adres en wat je nodig hebt, dan krijg je een vrijblijvende offerte op maat.'],
         ['Werk je ook voor particuliere verkopers?', 'Ja. Ik werk voor makelaars, ontwikkelaars en particuliere verkopers. Verkoop je de woning zelf, dan boek je de opname gewoon [online](/boeken). Hoe je de woning klaarzet, staat in de [checklist](/woning-klaarmaken-voor-fotos).'],
         ['Kan er in Amstelveen een drone vliegen?', 'Amstelveen ligt dicht bij Schiphol. Daar gelden strenge regels voor drones, dus per adres bekijk ik vooraf wat er mogelijk is. Meer over de regels staat bij [dronefotografie](/dronefotografie).'],
         ['Hoe snel heb ik alles?', 'Binnen 3 werkdagen na de opname, ook het meetrapport.']] },
@@ -753,6 +755,7 @@ const CSS2 = `
 .packs h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
 .packs p{font-size:15px;color:var(--ink-2);text-wrap:pretty}
 .packs a{margin-top:auto;padding-top:8px;font-size:15px;font-weight:500;justify-self:start;align-self:flex-start}
+@media print{.bar,.foot,.cta,.hero-img,#contact,.skip,section[aria-labelledby="h-diensten"]{display:none!important}.sec{padding:14px 0!important}body{background:#fff}}
 .rvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px var(--gap)}
 .rvs figure,.rvs blockquote{margin:0}.rvs figure{display:grid;align-content:start;gap:14px}.rvs figure:first-child{grid-column:1/-1}
 .rvs blockquote p{font-size:clamp(17px,1.35vw,20px);line-height:1.45;letter-spacing:-.01em;text-wrap:pretty}
