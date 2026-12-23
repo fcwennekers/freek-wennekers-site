@@ -26,7 +26,7 @@ Eén statische pagina: geen framework, geen build-stap. Live op https://freekwen
 ## AI-vindbaarheid
 
 Dezelfde feiten staan op vier plekken: de zichtbare tekst in `index.html`, de JSON-LD bovenin `index.html`,
-`index.md` en `llms.txt`. Verander je iets aan diensten, werkgebied, levertijd, portfolio of contact,
+`index.md` en `llms.txt`. De Google-score (5,0 uit 8 reviews, december 2026) staat in `index.html`, `index.md` en `llms.txt`: werk die bij als hij verandert. Verander je iets aan diensten, werkgebied, levertijd, portfolio of contact,
 pas het dan overal aan, ook in `tools/build-pages.mjs` (dienstpagina's). Werk ook `sitemap.xml` bij (datum en foto's).
 
 ## Foto's toevoegen of vervangen
