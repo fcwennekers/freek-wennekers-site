@@ -403,6 +403,41 @@ const SERVICES2 = [...SERVICES,
 
 const PAGES2 = [
   {
+    slug: 'vastgoedfotograaf-haarlem', crumb: 'Vastgoedfotograaf Haarlem',
+    title: 'Vastgoedfotograaf Haarlem · Woningfotografie | Freek Wennekers',
+    description: 'Vastgoedfotograaf in Haarlem: foto’s, video, 360°-tour en NEN 2580-meetrapport met plattegrond in één afspraak. Voor makelaars, binnen 3 werkdagen klaar.',
+    h1: 'Vastgoedfotograaf in Haarlem, van herenhuis tot stadsappartement.',
+    lead: 'Haarlem is mijn thuisbasis. Als vastgoedfotograaf en woningfotograaf werk ik in de hele stad. Foto’s, video, een 360°-tour en het NEN 2580-meetrapport maak ik in één afspraak, en binnen 3 werkdagen na de opname heb je alles.',
+    facts: ['Ruim 2.400 woningen gefotografeerd', 'Eén vaste fotograaf en stijl', 'Echte foto’s, kloppende maten'],
+    hero: ['schotersingel-07', 'Woonkamer met erker in een herenhuis aan de Schotersingel in Haarlem'],
+    place: { type: 'City', name: 'Haarlem' },
+    service: 'Vastgoedfotografie in Haarlem', serviceType: 'Woningfotografie, vastgoedvideo, 360°-tour en NEN 2580-meetrapport',
+    sections: [
+      { kind: 'projects', id: 'woningen', label: 'Een woning in Haarlem', items: [
+        ['schotersingel-61', 'Voorgevel van een herenhuis uit 1906 aan de Schotersingel in Haarlem', 'Schotersingel 67E', 'Haarlem', 'Woning in een herenhuis uit 1906, aan de singel.'],
+        ['schotersingel-11', 'Erker met uitzicht op het water aan de Schotersingel in Haarlem', 'Schotersingel 67E', 'Haarlem', 'De erker, met uitzicht op het groen en het water.'],
+        ['schotersingel-07', 'Woonkamer met erker in een herenhuis aan de Schotersingel in Haarlem', 'Schotersingel 67E', 'Haarlem', 'De woonkamer, met het licht uit de erker.']] },
+      { kind: 'text', id: 'haarlem', label: 'In Haarlem', paras: [
+        'In Haarlem staan veel oudere woningen: herenhuizen, bovenwoningen en jaren-dertigwoningen, vaak met een erker, glas-in-lood of paneeldeuren. Ik laat de ruimte en het licht zien, en de details die een woning haar karakter geven.',
+        'Licht, kleur en lijnen bewerk ik. Aan de woning zelf verander ik niets: echte foto’s, kloppende maten.',
+        'In dezelfde afspraak meet ik de woning in volgens NEN 2580. Je krijgt het [meetrapport](/nen-2580-meetrapport) met een [2D- en 3D-plattegrond](/plattegrond-laten-maken).'] },
+      { kind: 'list', id: 'krijgt', label: 'Wat je krijgt', items: [
+        'Foto’s van interieur, exterieur en details, klaar voor Funda.',
+        '[Video](/vastgoedvideo), liggend en staand.',
+        'Een [360°-tour](/360-graden-tour), waarin kopers zelf door de woning lopen.',
+        'Een [NEN 2580-meetrapport](/nen-2580-meetrapport) met 2D- en 3D-plattegrond.',
+        'Alles binnen 3 werkdagen na de opname, in één downloadlink.'] },
+      { kind: 'packs', id: 'pakketten', label: 'Pakketten' },
+      { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
+        ['Werk je alleen in Haarlem?', 'Nee. Vanuit Haarlem werk ik ook in Heemstede, Bloemendaal, Zandvoort, Velsen, Haarlemmermeer, [Amsterdam](/woningfotografie-amsterdam) en [Amstelveen](/vastgoedfotograaf-amstelveen).'],
+        ['Voor wie werk je?', 'Voor makelaars, ontwikkelaars en particuliere verkopers. De afspraak plan ik direct met de verkoper.'],
+        ['Kan er in Haarlem een drone vliegen?', 'Dat verschilt per adres. Ik bekijk vooraf welke regels er gelden en wat er mogelijk is. Meer over de regels staat bij [dronefotografie](/dronefotografie).'],
+        ['Hoe snel heb ik alles?', 'Binnen 3 werkdagen na de opname, ook het meetrapport.']] },
+      { kind: 'places', id: 'buurt', label: 'Ook in de buurt' },
+      { kind: 'services', id: 'diensten', label: 'Diensten' },
+    ],
+  },
+  {
     slug: 'woningfotografie-amsterdam', crumb: 'Woningfotografie Amsterdam',
     title: 'Vastgoedfotograaf Amsterdam · Woningfotografie | Freek Wennekers',
     description: 'Vastgoedfotograaf in Amsterdam: foto’s, video, 360°-tour en NEN 2580-meetrapport in één afspraak. Van Jordaanpand tot villa, binnen 3 werkdagen klaar.',
