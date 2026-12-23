@@ -12,7 +12,7 @@ const SITE = 'https://freekwennekers.com';
 const NAME = 'Freek Wennekers Vastgoedfotografie';
 const TEL = '+31628186551', TEL_TXT = '+31 6 28 18 65 51', MAIL = 'freekwennekers@gmail.com';
 const KVK = '88955672', LINKEDIN = 'https://www.linkedin.com/in/freekwennekers';
-const MODIFIED = '2026-11-11';
+const MODIFIED = '2026-12-23';
 const AREAS = [['City', 'Haarlem'], ['City', 'Heemstede'], ['City', 'Bloemendaal'], ['City', 'Zandvoort'],
   ['AdministrativeArea', 'Velsen'], ['AdministrativeArea', 'Haarlemmermeer'], ['City', 'Amsterdam'],
   ['City', 'Amstelveen'], ['City', 'Abcoude']];
@@ -45,8 +45,8 @@ const PAGES = [
       'Een staande versie voor Instagram, Facebook en andere social media.',
       'Als je wilt dronebeelden van de woning, de tuin en de omgeving.',
       'Alles binnen 3 werkdagen, samen met de foto’s.'],
-    qa: [['Waarom een video naast foto’s?', 'Een video laat zien hoe de ruimtes in elkaar overlopen en hoe het licht door de woning valt. Op losse foto’s is dat lastiger te zien.'],
-      ['Kan de video in dezelfde afspraak als de foto’s?', 'Ja. Foto’s, video, dronebeelden, een 360°-tour en het meetrapport maak ik in één afspraak. De woning hoeft dus maar één keer opgeruimd en klaargezet te worden.'],
+    qa: [['Waarom een video naast foto’s?', 'Een video laat zien hoe de ruimtes in elkaar overlopen en hoe het licht door de woning valt. Op losse foto’s is dat lastiger te zien. Een video telt ook mee voor een complete presentatie: zie <a class="ul" href="/hoger-op-funda">hoger op Funda</a>.'],
+      ['Kan de video in dezelfde afspraak als de foto’s?', 'Ja. Foto’s, video, dronebeelden, een 360°-tour en het meetrapport maak ik in één afspraak. De woning hoeft dus maar één keer opgeruimd en klaargezet te worden. Zo werk ik <a class="ul" href="/voor-makelaars">voor makelaars</a>.'],
       ['Waarom ook een staande versie?', 'Op een telefoon vult staand beeld het hele scherm. Daarom krijg je naast de liggende video ook een staande versie.']],
     thumbs: [['egelantiersstraat-03', 'Egelantiersstraat, Amsterdam', 'Woonkamer met vide in een grachtenpand aan de Egelantiersstraat'],
       ['larikslaan-02', 'Larikslaan 33, Amsterdam', 'Slaapkamer met uitzicht op het water aan de Larikslaan'],
@@ -63,8 +63,8 @@ const PAGES = [
     get: ['Dronefoto’s van de woning, de tuin en de omgeving.',
       'Dronebeelden in de woningvideo, liggend en staand.',
       'Alles binnen 3 werkdagen, samen met de andere foto’s.'],
-    qa: [['Wanneer hebben dronebeelden meerwaarde?', 'Bij vrijstaande woningen en villa’s, bij woningen aan het water of met een grote tuin, en overal waar de ligging een verkoopargument is.'],
-      ['Mag je overal met een drone vliegen?', 'Nee. Rond Schiphol gelden strenge regels voor drones, en die verschillen per plek, ook in Haarlem en Amsterdam. Per adres bekijk ik vooraf wat er mogelijk is.'],
+    qa: [['Wanneer hebben dronebeelden meerwaarde?', 'Bij vrijstaande woningen en villa’s, zoals deze in <a class="ul" href="/vastgoedfotograaf-amstelveen">Amstelveen</a>, bij woningen aan het water of met een grote tuin, en overal waar de ligging een verkoopargument is.'],
+      ['Mag je overal met een drone vliegen?', 'Nee. Rond Schiphol gelden strenge regels voor drones, en die verschillen per plek, ook in Haarlem en <a class="ul" href="/woningfotografie-amsterdam">Amsterdam</a>. Per adres bekijk ik vooraf wat er mogelijk is.'],
       ['Kan het samen met foto’s en video?', 'Ja. Dronebeelden maak ik in dezelfde afspraak als de foto’s en de <a class="ul" href="/vastgoedvideo">woningvideo</a>, en ze kunnen ook in die video.']],
     thumbs: [['tjalk-47', 'Tjalk, Amstelveen', 'Tuin van een villa aan de Tjalk, van bovenaf gefotografeerd'],
       ['larikslaan-03', 'Larikslaan 33, Amsterdam', 'Achtergevel en tuin van een moderne villa aan de Larikslaan'],
@@ -82,7 +82,7 @@ const PAGES = [
       'Een tour die je online bij de woning plaatst.',
       'Binnen 3 werkdagen klaar, samen met de foto’s.'],
     qa: [['Wat is het verschil tussen een 360°-foto en een virtuele tour?', 'Een 360°-foto toont één ruimte in alle richtingen. In een virtuele tour zijn die foto’s aan elkaar gekoppeld, zodat je van ruimte naar ruimte loopt.'],
-      ['Voor welke woningen is een tour handig?', 'Voor kopers die van verder weg komen of eerst online rondkijken, en voor woningen waarin de indeling het verhaal vertelt.'],
+      ['Voor welke woningen is een tour handig?', 'Voor kopers die van verder weg komen of eerst online rondkijken, voor <a class="ul" href="/nieuwbouw">nieuwbouw</a>, en voor woningen waarin de indeling het verhaal vertelt.'],
       ['Waarom gebruiken expats een 360°-tour?', 'Kopers die nog in het buitenland wonen of niet snel kunnen langskomen, lopen met een tour toch door de woning, voordat ze een bezichtiging plannen.'],
       ['Kan het samen met een plattegrond?', 'Ja. Het <a class="ul" href="/nen-2580-meetrapport">NEN 2580-meetrapport</a> met 2D- en 3D-plattegronden maak ik in dezelfde afspraak.']],
     thumbs: [['egelantiersstraat-13', 'Egelantiersstraat, Amsterdam', 'Open keuken en eethoek in een grachtenpand aan de Egelantiersstraat'],
@@ -103,6 +103,7 @@ const PAGES = [
       'Alles binnen 3 werkdagen, samen met de foto’s.'],
     qa: [['Wat is NEN 2580?', 'NEN 2580 is de Nederlandse norm voor het meten van oppervlakten en inhouden van gebouwen. Hij legt vast wat wel en niet meetelt als gebruiksoppervlakte.'],
       ['Wat is het verschil met de meetinstructie van makelaars?', 'Makelaars werken vaak met een branchebrede meetinstructie. Die is gebaseerd op NEN 2580, maar wijkt op enkele punten af.'],
+      ['Krijg ik ook plattegronden?', 'Ja, in 2D en 3D, als losse bestanden. Ze komen uit dezelfde meting als het meetrapport. Meer lees je bij <a class="ul" href="/plattegrond-laten-maken">plattegrond laten maken</a>.'],
       ['Waarom een woning laten inmeten?', 'Met een meetrapport vermeld je de gebruiksoppervlakte eenduidig, bijvoorbeeld op Funda. Zo weten kopers precies hoeveel vierkante meter ze krijgen.'],
       ['Waarom is de meetinstructie belangrijk voor makelaars?', 'NVM-makelaars vermelden de gebruiksoppervlakte volgens de meetinstructie. In 2018 oordeelde de Hoge Raad dat kopers daarop mogen vertrouwen; een makelaar die anders meet, kan aansprakelijk zijn voor de schade.']],
     thumbs: [['egelantiersstraat-16', 'Egelantiersstraat, Amsterdam', 'Keuken met kookeiland in een grachtenpand aan de Egelantiersstraat'],
@@ -428,9 +429,9 @@ const PAGES2 = [
   },
   {
     slug: 'voor-makelaars', crumb: 'Voor makelaars',
-    title: 'Fotograaf voor makelaars · Haarlem en Amsterdam | Freek Wennekers',
+    title: 'Vastgoedfotograaf voor makelaars in Haarlem | Freek Wennekers',
     description: 'Vastgoedfotograaf voor makelaars in Haarlem, Amsterdam en omstreken: foto’s, video, 360°-tour en NEN 2580-meetrapport in één afspraak, binnen 3 werkdagen.',
-    h1: 'Voor makelaars: één afspraak, alles binnen 3 werkdagen.',
+    h1: 'Vastgoedfotograaf voor makelaars: één afspraak, alles binnen 3 werkdagen.',
     lead: 'Foto’s, video liggend en staand, een 360°-tour en het NEN 2580-meetrapport met 2D- en 3D-plattegrond maak ik in één afspraak. Ik plan direct met de verkoper, en binnen 3 werkdagen na de opname staat alles klaar, ook het meetrapport.',
     facts: ['Ruim 2.400 woningen gefotografeerd', 'Eén vaste fotograaf en stijl', 'Echte foto’s, kloppende maten'],
     hero: ['larikslaan-01', 'Moderne villa aan de Larikslaan in Amsterdam bij schemering'],
