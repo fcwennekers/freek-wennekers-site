@@ -102,7 +102,11 @@ const PAGES = [
       '3D-plattegronden die de indeling in één oogopslag laten zien.',
       'Alles binnen 3 werkdagen, samen met de foto’s.'],
     qa: [['Wat is NEN 2580?', 'NEN 2580 is de Nederlandse norm voor het meten van oppervlakten en inhouden van gebouwen. Hij legt vast wat wel en niet meetelt als gebruiksoppervlakte.'],
-      ['Wat is het verschil met de meetinstructie van makelaars?', 'Makelaars werken vaak met een branchebrede meetinstructie. Die is gebaseerd op NEN 2580, maar wijkt op enkele punten af.'],
+      ['Wat is het verschil met de meetinstructie van makelaars?', 'De branchebrede meetinstructie is gebaseerd op NEN 2580 en wijkt op twee punten af. Ze splitst de oppervlakte binnen in wonen en overige inpandige ruimte, en rekent dragende binnenwanden mee. De versie van juli 2019 staat bij de <a class="ul" href="https://www.nvm.nl/wonen/verkopen/meetinstructie/" target="_blank" rel="noopener">NVM</a>.'],
+      ['Wat telt mee als gebruiksoppervlakte wonen?', 'Volgens de meetinstructie onder meer de woonkamer, slaapkamers, keuken, badkamer, toilet, gang en vaste kasten. Vloer waar het lager is dan 1,50 meter telt niet mee, behalve onder een trap. Een vide of trapgat van 4 m² of groter telt ook niet mee.'],
+      ['Tellen een zolder, kelder of garage mee?', 'Een kelder of aangebouwde garage die alleen als berging geschikt is, valt onder overige inpandige ruimte en niet onder wonen. Dat geldt ook voor een zolder zonder vaste trap of met minder dan 0,5 m² raam. Een losstaande schuur is externe bergruimte.'],
+      ['Telt een balkon of dakterras mee?', 'Niet als woonoppervlakte. Een balkon, dakterras, veranda of carport is gebouwgebonden buitenruimte en wordt apart gemeten.'],
+      ['Waarom staat er in de BAG een andere oppervlakte?', 'De BAG telt wonen en overige inpandige ruimte bij elkaar op. In een advertentie staan die zoveel mogelijk apart. Daardoor kan de BAG hoger uitkomen dan de woonoppervlakte op Funda.'],
       ['Krijg ik ook plattegronden?', 'Ja, in 2D en 3D, als losse bestanden. Ze komen uit dezelfde meting als het meetrapport. Meer lees je bij <a class="ul" href="/plattegrond-laten-maken">plattegrond laten maken</a>.'],
       ['Waarom een woning laten inmeten?', 'Met een meetrapport vermeld je de gebruiksoppervlakte eenduidig, bijvoorbeeld op Funda. Zo weten kopers precies hoeveel vierkante meter ze krijgen.'],
       ['Waarom is de meetinstructie belangrijk voor makelaars?', 'NVM-makelaars vermelden de gebruiksoppervlakte volgens de meetinstructie. In 2018 oordeelde de Hoge Raad dat kopers daarop mogen vertrouwen; een makelaar die anders meet, kan aansprakelijk zijn voor de schade.']],
@@ -336,7 +340,7 @@ ${others.map(s => `      <li><a class="ul" href="${s.href}">${s.name}</a><p>${s.
     </div>
   </section>
 
-  <section class="sec wrap" id="contact" aria-labelledby="h-contact">
+  <section class="sec wrap" id="contact" aria-labelledby="h-contact" data-nosnippet>
     <div class="split">
     <h2 class="label" id="h-contact">Contact</h2>
     <div class="cbox">
@@ -351,7 +355,7 @@ ${others.map(s => `      <li><a class="ul" href="${s.href}">${s.name}</a><p>${s.
 </main>
 
 <footer class="foot">
-  <div class="wrap"><div>
+  <div class="wrap" data-nosnippet><div>
     <i class="sig" aria-hidden="true"></i>
     <span>© 2026 ${NAME}</span>
     <span>Haarlem · KvK ${KVK}</span>
@@ -408,7 +412,7 @@ const PAGES2 = [
         ['valeriusterras-18', 'Woonkamer met glazen pui naar het terras aan het Valeriusterras in Amsterdam', 'Valeriusterras', 'Amsterdam', 'Nieuwbouwappartement met open keuken en een groot terras.'],
         ['larikslaan-02', 'Slaapkamer met glazen wand en uitzicht op het water aan de Larikslaan in Amsterdam', 'Larikslaan 33', 'Amsterdam', 'Moderne villa aan het water, met veel glas en een open trap.']] },
       { kind: 'text', id: 'amsterdam', label: 'In Amsterdam', paras: [
-        'In Amsterdam fotografeer ik smalle panden met steile trappen, bovenwoningen, nieuwbouwappartementen en villa’s aan de rand van de stad. Ik houd de lijnen recht en laat zien hoe het licht binnenvalt, zodat kopers bij de bezichtiging herkennen wat ze online zagen.',
+        'Als woningfotograaf in Amsterdam werk ik in smalle panden met steile trappen, bovenwoningen, nieuwbouwappartementen en villa’s aan de rand van de stad. Ik houd de lijnen recht en laat zien hoe het licht binnenvalt, zodat kopers bij de bezichtiging herkennen wat ze online zagen.',
         'Licht, kleur en lijnen bewerk ik. Aan de woning zelf verander ik niets: echte foto’s, kloppende maten.',
         'In dezelfde afspraak meet ik de woning in volgens NEN 2580. Je krijgt het [meetrapport](/nen-2580-meetrapport) met 2D- en 3D-plattegronden, zodat de vierkante meters in de advertentie kloppen, ook bij appartementen.'] },
       { kind: 'packs', id: 'pakketten', label: 'Pakketten' },
@@ -448,8 +452,12 @@ const PAGES2 = [
         'Een link naar de 360°-tour.',
         'Het NEN 2580-meetrapport als pdf.',
         '2D- en 3D-plattegronden als losse bestanden.'] },
+      { kind: 'projects', id: 'portfolio', label: 'Uit het portfolio', items: [
+        ['schotersingel-07', 'Woonkamer met ronde erker in een herenhuis aan de Schotersingel in Haarlem', 'Schotersingel 67E', 'Haarlem', 'Woning in een herenhuis uit 1906, met een ronde erker.'],
+        ['egelantiersstraat-16', 'Keuken met kookeiland in een pand aan de Egelantiersstraat in Amsterdam', 'Egelantiersstraat', 'Jordaan, Amsterdam', 'Pand met vide, stalen trap en een binnenplaats.'],
+        ['tjalk-15', 'Achtergevel en tuin van een vrijstaande villa aan de Tjalk in Amstelveen', 'Tjalk', 'Amstelveen', 'Vrijstaande villa met grote tuin en tuindeuren.']] },
       { kind: 'text', id: 'stijl', label: 'Vaste fotograaf, vaste stijl', paras: [
-        'Elke woning fotografeer en bewerk ik zelf. Zo ziet al je aanbod er hetzelfde uit, van het appartement tot de villa, en weet je wat je krijgt.',
+        'Als vaste woningfotograaf van je kantoor fotografeer en bewerk ik elke woning zelf. Zo ziet al je aanbod er hetzelfde uit, van het appartement tot de villa, en weet je wat je krijgt.',
         'Heb je meerdere woningen per maand, dan plan ik graag een vaste fotodag met je kantoor. Je krijgt één factuur per maand.'] },
       { kind: 'text', id: 'echt', label: 'Echte foto’s, kloppende maten', paras: [
         'Licht, kleur en lijnen bewerk ik. Aan de woning zelf verander ik niets. Virtual staging doe ik alleen op verzoek, apart en duidelijk als bewerkt aangegeven.',
@@ -975,7 +983,7 @@ ${CSS2}
     <figure class="hero-img"><img src="img/${p.hero[0]}-1200.webp" srcset="${srcset(p.hero[0])}" sizes="(min-width: 1280px) 1200px, 100vw" alt="${esc(p.hero[1])}" fetchpriority="high" decoding="async"></figure>` : ''}
   </section>
 ${p.sections.map(s => renderSection(s, p)).join('')}${isForm ? '' : `
-  <section class="sec wrap" id="contact" aria-labelledby="h-contact">
+  <section class="sec wrap" id="contact" aria-labelledby="h-contact" data-nosnippet>
     <div class="split">
     <h2 class="label" id="h-contact">Boeken</h2>
     <div class="cbox">
@@ -990,7 +998,7 @@ ${p.sections.map(s => renderSection(s, p)).join('')}${isForm ? '' : `
 `}</main>
 
 <footer class="foot">
-  <div class="wrap"><div>
+  <div class="wrap" data-nosnippet><div>
     <i class="sig" aria-hidden="true"></i>
     <span>© 2026 ${NAME}</span>
     <span>Haarlem · KvK ${KVK}</span>

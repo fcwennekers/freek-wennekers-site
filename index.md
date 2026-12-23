@@ -55,7 +55,7 @@ Zeven woningen, van grachtenpand tot villa.
 
 ## Over
 
-Ik ben Freek Wennekers, vastgoedfotograaf in Haarlem, Amsterdam en omstreken. Ik werk voor makelaars, ontwikkelaars en particuliere verkopers en heb ruim 2.400 woningen gefotografeerd.
+Ik ben Freek Wennekers, vastgoedfotograaf in Haarlem, Amsterdam en omstreken. Als woningfotograaf werk ik voor makelaars, ontwikkelaars en particuliere verkopers, en ik heb ruim 2.400 woningen gefotografeerd.
 
 Vanuit Haarlem werk ik onder meer in Heemstede, Bloemendaal, Zandvoort, Hoofddorp, Amsterdam en Amstelveen, ook voor woningen in het hogere segment.
 
