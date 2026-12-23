@@ -484,6 +484,43 @@ const PAGES2 = [
     ],
   },
   {
+    slug: 'real-estate-photographer', crumb: 'Real estate photographer', lang: 'en',
+    title: 'Real Estate Photographer Haarlem & Amsterdam | Freek Wennekers',
+    description: 'Property photography in Haarlem, Amsterdam and Amstelveen: photos, video, 360° tour, measurement report and floor plans in one visit. Done in 3 working days.',
+    h1: 'Real estate photographer in Haarlem and Amsterdam.',
+    lead: 'Photos, video, a 360° tour and a NEN 2580 measurement report with floor plans, all made in one visit. You receive everything within 3 working days after the shoot.',
+    facts: ['More than 2,400 homes photographed', 'One photographer, one style', 'Real photos, accurate measurements'],
+    hero: ['egelantiersstraat-03', 'Living room with double-height ceiling and steel staircase on Egelantiersstraat, Amsterdam'],
+    service: 'Real estate photography', serviceType: 'Property photography, video, 360° tour and NEN 2580 measurement report',
+    sections: [
+      { kind: 'flow', id: 'how', label: 'How it works', items: [
+        'You email or call me with the address and what you need.',
+        'I plan the visit directly with the seller.',
+        'In one visit I take the photos and measure the home. Video and a 360° tour are made at the same time.',
+        'Within 3 working days you receive one download link with everything.'] },
+      { kind: 'list', id: 'packages', label: 'Packages', items: [
+        'Basic: photos and a measurement report, with 2D and 3D floor plans.',
+        'Complete: everything in Basic, plus video (landscape and portrait) and a 360° tour.',
+        'Photos only: interior and exterior photos, edited and ready for Funda.',
+        'Extras: drone photos, drone video, detail shots and a key service.'] },
+      { kind: 'projects', id: 'work', label: 'Recent work', items: [
+        ['schotersingel-07', 'Living room with bay window on Schotersingel, Haarlem', 'Schotersingel', 'Haarlem', 'Home in a townhouse from 1906, with a curved bay window.'],
+        ['larikslaan-01', 'Modern villa on Larikslaan, Amsterdam, at dusk', 'Larikslaan', 'Amsterdam', 'Modern villa on the water, photographed at dusk.'],
+        ['tjalk-15', 'Garden and terrace of a detached villa on Tjalk, Amstelveen', 'Tjalk', 'Amstelveen', 'Detached villa with a large garden.']] },
+      { kind: 'text', id: 'dutch', label: 'Selling in the Netherlands', paras: [
+        'Most homes in the Netherlands are listed on Funda. According to [Funda](https://www.funda.nl/voormakelaars/artikel-makelaar/het-belang-van-een-volledige-presentatie/), 75% of consumers do not want to view a home if the floor plan is missing. That is why my packages combine photos with floor plans.',
+        'The floor area is measured according to NEN 2580, the Dutch standard for measuring buildings. Buyers know exactly how many square metres they get, and your estate agent can use the report for the listing.',
+        'I edit light, colour and straight lines. I do not change the home itself.'] },
+      { kind: 'faq', id: 'faq', label: 'Good to know', qa: [
+        ['How much does a real estate photographer cost?', 'That depends on the package and the extras you choose. Send me the address and what you need, and you receive a quote without obligation.'],
+        ['Do I have to be at home during the shoot?', 'No. With the key service I collect the key and bring it back.'],
+        ['What is a NEN 2580 measurement report?', 'NEN 2580 is the Dutch standard for measuring floor areas. The report shows the usable floor area of the home and how it was measured.'],
+        ['Can you use a drone?', 'That depends on the address. There are strict rules around Schiphol Airport, so I check in advance what is possible.'],
+        ['How do I prepare my home?', 'Tidy up, clean the windows, open the curtains and put away personal items such as family photos and mail. Check that all the lights work, and move cars and bins out of sight.'],
+        ['Where do you work?', 'In Haarlem, Heemstede, Bloemendaal, Zandvoort, Velsen, Haarlemmermeer, Amsterdam, Amstelveen and Abcoude.']] },
+    ],
+  },
+  {
     slug: 'portfolio', crumb: 'Portfolio',
     title: 'Portfolio vastgoedfotografie · 7 woningen | Freek Wennekers',
     description: 'Voorbeelden van vastgoedfotografie: veertig foto’s van zeven woningen in Haarlem, Amsterdam, Amstelveen en Abcoude, van herenhuis tot nieuwbouw en villa.',
@@ -524,6 +561,7 @@ const PAGES2 = [
         'Alles binnen 3 werkdagen na de opname, in één downloadlink.'] },
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Kom je voor een opname naar Amsterdam?', 'Ja. Vanuit Haarlem werk ik in heel Amsterdam, en ook in [Amstelveen](/vastgoedfotograaf-amstelveen) en Abcoude.'],
+        ['Wat kost een vastgoedfotograaf in Amsterdam?', 'Dat hangt af van het pakket en van wat je erbij wilt, zoals dronebeelden of een 360°-tour. Stuur het adres en wat je nodig hebt, dan krijg je een vrijblijvende offerte op maat.'],
         ['Werk je ook voor particuliere verkopers?', 'Ja. Ik werk voor makelaars, ontwikkelaars en particuliere verkopers. Verkoop je de woning zelf, dan boek je de opname gewoon [online](/boeken). Hoe je de woning klaarzet, staat in de [checklist](/woning-klaarmaken-voor-fotos).'],
         ['Tellen een dakterras, balkon of berging mee als woonoppervlakte?', 'Nee. Volgens de [meetinstructie](https://www.nvm.nl/wonen/verkopen/meetinstructie/) zijn een dakterras en een balkon gebouwgebonden buitenruimte. Een losse berging buiten de woning is externe bergruimte. Ze worden apart gemeten. Meer staat bij [NEN 2580 inmeten](/nen-2580-meetrapport).'],
         ['Hoe snel heb ik de foto’s en het meetrapport?', 'Binnen 3 werkdagen na de opname. Alles komt tegelijk, in één downloadlink.'],
@@ -713,6 +751,7 @@ const PAGES2 = [
       { kind: 'packs', id: 'pakketten', label: 'Pakketten' },
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Kom je voor een opname naar Amstelveen?', 'Ja. Vanuit Haarlem werk ik in heel Amstelveen, en ook in [Amsterdam](/woningfotografie-amsterdam) en Abcoude.'],
+        ['Wat kost een vastgoedfotograaf in Amstelveen?', 'Dat hangt af van het pakket en van wat je erbij wilt, zoals dronebeelden of een 360°-tour. Stuur het adres en wat je nodig hebt, dan krijg je een vrijblijvende offerte op maat.'],
         ['Werk je ook voor particuliere verkopers?', 'Ja. Ik werk voor makelaars, ontwikkelaars en particuliere verkopers. Verkoop je de woning zelf, dan boek je de opname gewoon [online](/boeken). Hoe je de woning klaarzet, staat in de [checklist](/woning-klaarmaken-voor-fotos).'],
         ['Kan er in Amstelveen een drone vliegen?', 'Amstelveen ligt dicht bij Schiphol. Daar gelden strenge regels voor drones, dus per adres bekijk ik vooraf wat er mogelijk is. Meer over de regels staat bij [dronefotografie](/dronefotografie).'],
         ['Hoe snel heb ik alles?', 'Binnen 3 werkdagen na de opname, ook het meetrapport.']] },
@@ -802,6 +841,7 @@ const CSS2 = `
 .packs h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
 .packs p{font-size:15px;color:var(--ink-2);text-wrap:pretty}
 .packs a{margin-top:auto;padding-top:8px;font-size:15px;font-weight:500;justify-self:start;align-self:flex-start}
+@media print{.bar,.foot,.cta,.hero-img,#contact,.skip,section[aria-labelledby="h-diensten"]{display:none!important}.sec{padding-top:14px!important;padding-bottom:14px!important}body{background:#fff}}
 .label small{display:block;margin-top:4px;font-size:inherit;font-weight:400;color:var(--ink-3)}
 .gal{display:grid;gap:var(--gap);scroll-margin-top:100px}.gal .intro{margin-bottom:6px}
 .gr{display:flex;align-items:flex-start;gap:var(--gap)}.gr figure{min-width:0;margin:0}
@@ -943,7 +983,7 @@ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':
 
 function section(id, label, inner, cls = 'sec wrap') {
   return `
-  <section class="${cls}" aria-labelledby="h-${id}">
+  <section class="${cls}"${['packages', 'work'].includes(id) ? ` id="${id}"` : ''} aria-labelledby="h-${id}">
     <div class="split">
     <h2 class="label" id="h-${id}">${label}</h2>
 ${inner}
@@ -1066,10 +1106,12 @@ ${[8, 10, 12, 14, 16, 18].map(u => `              <text class="z-u${u % 4 ? ' z-
 function page2(p) {
   const url = `${SITE}/${p.slug}`, B = `${SITE}/#bedrijf`;
   const heroUrl = p.hero ? `${SITE}/img/${p.hero[0]}-1800.webp` : null;
+  const en = p.lang === 'en', t = (nl, eng) => en ? eng : nl;
+  const boek = en ? `mailto:${MAIL}?subject=Photo%20shoot` : '/boeken', boekT = t('Boek een opname', 'Email me about a shoot');
   const ogUrl = p.hero || p.gallery ? `${SITE}/og/${p.slug}.jpg` : `${SITE}/og.jpg`;
   const faq = p.sections.filter(s => s.kind === 'faq').flatMap(s => s.qa);
   const graph = [
-    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: 'nl-NL',
+    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: t('nl-NL', 'en'),
       isPartOf: { '@id': `${SITE}/#website` }, about: { '@id': p.service ? `${url}#dienst` : B }, breadcrumb: { '@id': `${url}#kruimelpad` },
       ...(heroUrl ? { primaryImageOfPage: heroUrl } : {}), dateModified: MODIFIED },
     { '@type': 'BreadcrumbList', '@id': `${url}#kruimelpad`, itemListElement: [
@@ -1079,8 +1121,8 @@ function page2(p) {
   if (p.service) {
     graph.push({ '@type': 'Service', '@id': `${url}#dienst`, name: p.service, serviceType: p.serviceType, description: p.description, url,
       ...(heroUrl ? { image: heroUrl } : {}), provider: { '@id': B }, areaServed: p.place ? { '@type': p.place.type, name: p.place.name } : AREAS.map(([t, n]) => ({ '@type': t, name: n })),
-      hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Pakketten', itemListElement: PACKAGES.map(k => ({
-        '@type': 'Offer', itemOffered: { '@type': 'Service', name: k.name, description: k.text }, url: `${SITE}/boeken?pakket=${k.id}` })) } });
+      ...(en ? {} : { hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Pakketten', itemListElement: PACKAGES.map(k => ({
+        '@type': 'Offer', itemOffered: { '@type': 'Service', name: k.name, description: k.text }, url: `${SITE}/boeken?pakket=${k.id}` })) } }) });
   }
   if (p.gallery) {
     graph.push({ '@type': 'ImageGallery', '@id': `${url}#galerij`, url, name: 'Portfolio vastgoedfotografie', inLanguage: 'nl-NL', creator: { '@id': B },
@@ -1089,7 +1131,7 @@ function page2(p) {
         creator: { '@type': 'Person', name: 'Freek Wennekers' }, contentLocation: { '@type': 'Place', name: `${w.name}, ${w.place}` } }; })) });
   }
   if (faq.length) {
-    graph.push({ '@type': 'FAQPage', '@id': `${url}#vragen`, url, inLanguage: 'nl-NL', mainEntity: faq.map(([q, a]) => ({
+    graph.push({ '@type': 'FAQPage', '@id': `${url}#vragen`, url, inLanguage: t('nl-NL', 'en'), mainEntity: faq.map(([q, a]) => ({
       '@type': 'Question', name: plain(q), acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) });
   }
   graph.push(
@@ -1100,7 +1142,7 @@ function page2(p) {
   const navLink = (h, t, cls = '') => `<a${cls ? ` class="${cls}"` : ''} href="${h}"${h === `/${p.slug}` ? ' aria-current="page"' : ''}>${t}</a>`;
   const isForm = p.sections.some(s => s.kind === 'form');
   return `<!doctype html>
-<html lang="nl">
+<html lang="${t('nl', 'en')}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -1115,7 +1157,7 @@ function page2(p) {
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${url}">
-<meta property="og:locale" content="nl_NL">
+<meta property="og:locale" content="${t('nl_NL', 'en_GB')}">
 <meta property="og:site_name" content="${NAME}">
 <meta property="og:title" content="${esc(p.title)}">
 <meta property="og:description" content="${esc(p.description)}">
@@ -1136,33 +1178,33 @@ ${CSS2}
 </style>
 </head>
 <body>
-<a class="skip" href="#inhoud">Naar de inhoud</a>
+<a class="skip" href="#inhoud">${t('Naar de inhoud', 'Skip to content')}</a>
 
 <header class="bar" id="top">
   <div class="wrap">
-    <a href="/" aria-label="${NAME}, naar de homepage"><i class="sig" aria-hidden="true"></i></a>
-    <nav aria-label="Hoofdmenu">${navLink('/#diensten', 'Diensten')}${navLink('/#werk', 'Werk')}${navLink('/#over', 'Over', 'opt')}${navLink('/boeken', 'Boeken', 'nb')}</nav>
+    <a href="/" aria-label="${NAME}, ${t('naar de homepage', 'to the homepage')}"><i class="sig" aria-hidden="true"></i></a>
+    <nav aria-label="${t('Hoofdmenu', 'Main menu')}">${en ? `<a href="#packages">Packages</a><a href="#work">Work</a><a class="opt" href="/" hreflang="nl" lang="nl">Nederlands</a><a class="nb" href="#contact">Contact</a>` : navLink('/#diensten', 'Diensten') + navLink('/#werk', 'Werk') + navLink('/#over', 'Over', 'opt') + navLink('/boeken', 'Boeken', 'nb')}</nav>
   </div>
 </header>
 
 <main id="inhoud">
   <section class="hero wrap" aria-labelledby="h-pagina">
-    <nav class="crumbs" aria-label="Kruimelpad"><ol><li><a class="ul" href="/">Home</a></li><li aria-current="page">${p.crumb}</li></ol></nav>
+    <nav class="crumbs" aria-label="${t('Kruimelpad', 'Breadcrumb')}"><ol><li><a class="ul" href="/">Home</a></li><li aria-current="page">${p.crumb}</li></ol></nav>
     <h1 class="display" id="h-pagina">${p.h1}</h1>
     <p class="lead">${p.lead}</p>
-    ${isForm ? `<p class="cta">Liever bellen? <a class="ul" href="tel:${TEL}">${TEL_NL}</a></p>` : `<div class="cta"><a class="btn" href="/boeken">Boek een opname</a><a class="ul" href="tel:${TEL}">Bel ${TEL_NL}</a></div>`}${p.facts ? `
+    ${isForm ? `<p class="cta">Liever bellen? <a class="ul" href="tel:${TEL}">${TEL_NL}</a></p>` : `<div class="cta"><a class="btn" href="${boek}">${boekT}</a><a class="ul" href="tel:${TEL}">${t(`Bel ${TEL_NL}`, 'Call +31 6 28 18 65 51')}</a></div>`}${p.facts ? `
     <ul class="facts">${p.facts.map(t => `<li>${t}</li>`).join('')}</ul>` : ''}${p.hero ? `
     <figure class="hero-img"><img src="img/${p.hero[0]}-1200.webp" srcset="${srcset(p.hero[0])}" sizes="(min-width: 1280px) 1200px, 100vw" alt="${esc(p.hero[1])}" fetchpriority="high" decoding="async"></figure>` : ''}
   </section>
 ${p.sections.map(s => renderSection(s, p)).join('')}${isForm ? '' : `
   <section class="sec wrap" id="contact" aria-labelledby="h-contact" data-nosnippet>
     <div class="split">
-    <h2 class="label" id="h-contact">Boeken</h2>
+    <h2 class="label" id="h-contact">${t('Boeken', 'Contact')}</h2>
     <div class="cbox">
-      <div class="c-intro"><p class="display">Opname boeken?</p><p class="note">Vul het formulier in, dan plan ik de afspraak direct met de verkoper. Binnen 3 werkdagen na de opname heb je alles, ook het meetrapport.</p><a class="btn" href="/boeken">Boek een opname</a></div>
+      <div class="c-intro"><p class="display">${t('Opname boeken?', 'Book a shoot?')}</p><p class="note">${t('Vul het formulier in, dan plan ik de afspraak direct met de verkoper. Binnen 3 werkdagen na de opname heb je alles, ook het meetrapport.', 'Send me the address and what you need. You receive everything within 3 working days after the shoot, including the measurement report.')}</p><a class="btn" href="${boek}">${boekT}</a></div>
       <div class="c-ways">
-        <div class="way"><span class="k">Telefoon</span><a class="ul" href="tel:${TEL}">${TEL_NL}</a></div>
-        <div class="way"><span class="k">E-mail</span><a class="ul" href="mailto:${MAIL}">${MAIL}</a></div>
+        <div class="way"><span class="k">${t('Telefoon', 'Phone')}</span><a class="ul" href="tel:${TEL}">${t(TEL_NL, '+31 6 28 18 65 51')}</a></div>
+        <div class="way"><span class="k">${t('E-mail', 'Email')}</span><a class="ul" href="mailto:${MAIL}">${MAIL}</a></div>
       </div>
     </div>
     </div>
@@ -1175,8 +1217,9 @@ ${p.sections.map(s => renderSection(s, p)).join('')}${isForm ? '' : `
     <span>© 2026 ${NAME}</span>
     <span>Haarlem · KvK ${KVK}</span>
     <a class="ul" href="${LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a>
+    ${en ? '<a class="ul" href="/" hreflang="nl" lang="nl">Nederlands</a>' : '<a class="ul" href="/real-estate-photographer" hreflang="en" lang="en">English</a>'}
     <a class="ul" href="llms.txt">llms.txt</a>
-    <a class="ul" href="#top">Naar boven</a>
+    <a class="ul" href="#top">${t('Naar boven', 'Back to top')}</a>
   </div></div>
 </footer>${isForm ? `
 <script>${FORM_JS}
