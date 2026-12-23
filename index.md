@@ -44,6 +44,8 @@ Zeven woningen, van grachtenpand tot villa.
 
 ## Ervaringen
 
+Gemiddeld 5,0 uit 8 reviews op [Google](https://www.google.com/maps?cid=1004552734545615995) (december 2026).
+
 > We hebben de samenwerking met deze fotograaf altijd als ontzettend prettig ervaren. Zijn stijl en bewerkingen zijn prachtig, en ook de planning en communicatie verlopen altijd heel fijn en soepel. Hij denkt goed mee, komt afspraken na en zorgt voor een ontspannen sfeer. Absoluut een aanrader!
 > — Steven van der Weijden, beëdigd makelaar o.g., Ramón Mossel Makelaardij
 
