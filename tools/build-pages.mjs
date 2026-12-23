@@ -673,6 +673,7 @@ const CSS2 = `
 .unit span{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--ink-3);pointer-events:none}
 .book .unit input{padding-right:46px}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:641px){.opts.drie{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .oc{position:relative;display:grid;gap:4px;align-content:start;padding:15px 16px 16px 44px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;transition:border-color .2s var(--soft),box-shadow .2s var(--soft)}
 .oc input{position:absolute;left:16px;top:18px;width:18px;height:18px;margin:0;accent-color:var(--ink)}
 .oc:has(input:checked){border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
@@ -826,10 +827,11 @@ ${s.items.map((t, i) => `        <li><b>${String(i + 1).padStart(2, '0')}</b><p>
         <div class="f"><label for="f-plaats">Plaats</label><input id="f-plaats" name="Plaats" required autocomplete="off"></div>
         <div class="f"><label for="f-m2">Woonoppervlakte</label><div class="unit"><input id="f-m2" name="Woonoppervlakte" inputmode="numeric" autocomplete="off" placeholder="Zoek ik voor je op"><span>m²</span></div></div>
           <p class="h full" id="f-m2-h" aria-live="polite">Vul adres en plaats in, dan zoek ik de woonoppervlakte op in het Kadaster.</p>
-        <div class="f full"><span class="lab" id="f-won-l">Bewoond of leegstaand</span>
-          <div class="opts" role="radiogroup" aria-labelledby="f-won-l">
+        <div class="f full"><span class="lab" id="f-won-l">Leeg, bewoond of gestyled</span>
+          <div class="opts drie" role="radiogroup" aria-labelledby="f-won-l">
+            <label class="oc"><input type="radio" name="Bewoning" value="Leeg" required><b>Leeg</b><span>Er staan geen meubels</span></label>
             <label class="oc"><input type="radio" name="Bewoning" value="Bewoond" required><b>Bewoond</b><span>Er wordt nog gewoond</span></label>
-            <label class="oc"><input type="radio" name="Bewoning" value="Leegstaand" required><b>Leegstaand</b><span>De woning is leeg</span></label>
+            <label class="oc"><input type="radio" name="Bewoning" value="Gestyled" required><b>Gestyled</b><span>Ingericht voor de verkoop</span></label>
           </div>
         </div>
       </div></fieldset>

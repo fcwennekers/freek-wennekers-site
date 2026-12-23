@@ -14,7 +14,7 @@ Eén statische pagina: geen framework, geen build-stap. Live op https://freekwen
 | `data/makelaars.json` | Kantorenlijst voor het aanvullen in het boekformulier; gemaakt uit `tools/makelaars.txt` (niet met de hand aanpassen) |
 | `og/` | Deelafbeeldingen (1200×630) per dienstpagina |
 | `llms.txt`, `index.md` | Samenvatting en volledige tekstversie van de site voor AI-assistenten |
-| `img/` | Alle foto's als WebP in 320, 640, 1200 en 1800 px breed |
+| `img/` | Alle foto's als WebP in 320, 640, 1200 en 1800 px breed. `-groot` is de scherpste versie (tot 2160 px) voor de grote weergave van het portfolio; ontbreekt die bij een foto, zet hem dan in `index.html` in `GEENGROOT` |
 | `fonts/` | Switzer 400 en 500 (Indian Type Foundry, via fontshare.com, vrij voor commercieel gebruik) |
 | `404.html` | Pagina voor links die niet bestaan |
 | `robots.txt`, `sitemap.xml` | Voor zoekmachines en AI-crawlers (trainingsbots mogen de foto's niet ophalen) |

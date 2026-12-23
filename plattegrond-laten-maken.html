@@ -162,6 +162,7 @@ nav a:hover{background-size:100% 1px}
 .unit span{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--ink-3);pointer-events:none}
 .book .unit input{padding-right:46px}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:641px){.opts.drie{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .oc{position:relative;display:grid;gap:4px;align-content:start;padding:15px 16px 16px 44px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;transition:border-color .2s var(--soft),box-shadow .2s var(--soft)}
 .oc input{position:absolute;left:16px;top:18px;width:18px;height:18px;margin:0;accent-color:var(--ink)}
 .oc:has(input:checked){border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
