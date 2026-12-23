@@ -10,6 +10,7 @@ Eén statische pagina: geen framework, geen build-stap. Live op https://freekwen
 | `index.html` | De hele site: opening, intro, diensten, werk, over, contact (HTML, CSS en JS in één bestand) |
 | `vastgoedvideo.html`, `dronefotografie.html`, `360-graden-tour.html`, `nen-2580-meetrapport.html` | Dienstpagina's, gemaakt met `tools/build-pages.mjs` (niet met de hand aanpassen) |
 | `voor-makelaars.html`, `hoger-op-funda.html`, `plattegrond-laten-maken.html`, `nieuwbouw.html` | Pagina's voor makelaars en per dienst, gemaakt met `tools/build-pages.mjs` |
+| `portfolio.html` | Alle portfoliofoto's per woning, met bijschrift; de lijst staat in `PORTFOLIO` in `tools/build-pages.mjs`. Nieuwe portfoliofoto's ook daar toevoegen |
 | `woning-klaarmaken-voor-fotos.html` | Checklist voor verkopers, om door te sturen; gemaakt met `tools/build-pages.mjs` |
 | `vastgoedfotograaf-haarlem.html`, `woningfotografie-amsterdam.html`, `vastgoedfotograaf-amstelveen.html`, `boeken.html` | Plaatspagina's en boekingsformulier (noindex), ook gemaakt met `tools/build-pages.mjs` |
 | `data/makelaars.json` | Kantorenlijst voor het aanvullen in het boekformulier; gemaakt uit `tools/makelaars.txt` (niet met de hand aanpassen) |

@@ -137,6 +137,12 @@ nav a:hover{background-size:100% 1px}
 .packs h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
 .packs p{font-size:15px;color:var(--ink-2);text-wrap:pretty}
 .packs a{margin-top:auto;padding-top:8px;font-size:15px;font-weight:500;justify-self:start;align-self:flex-start}
+.label small{display:block;margin-top:4px;font-size:inherit;font-weight:400;color:var(--ink-3)}
+.gal{display:grid;gap:var(--gap);scroll-margin-top:100px}.gal .intro{margin-bottom:6px}
+.gr{display:flex;align-items:flex-start;gap:var(--gap)}.gr figure{min-width:0;margin:0}
+.gr img{display:block;width:100%;height:auto;border-radius:6px;background:var(--bg-2)}
+.gr figcaption{margin-top:8px;font-size:14px;line-height:1.35;color:var(--ink-3);text-wrap:pretty}
+@media (max-width:640px){.gr{flex-direction:column}.gr figure{flex:none!important;width:100%}}
 .rvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px var(--gap)}
 .rvs figure,.rvs blockquote{margin:0}.rvs figure{display:grid;align-content:start;gap:14px}.rvs figure:first-child{grid-column:1/-1}
 .rvs blockquote p{font-size:clamp(17px,1.35vw,20px);line-height:1.45;letter-spacing:-.01em;text-wrap:pretty}

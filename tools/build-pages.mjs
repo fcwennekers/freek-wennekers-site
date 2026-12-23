@@ -3,7 +3,7 @@
 // Daarnaast de nieuwe pagina's (boeken.html, woningfotografie-amsterdam.html) uit PAGES2. Geen prijzen op de site.
 // Gebruik: node tools/build-pages.mjs   (daarna de .html-bestanden committen; Vercel zet ze online)
 // Tekst aanpassen: hieronder in PAGES of PAGES2. Een voorbeeld toevoegen (video, tour, plattegrond): vul `example` in.
-import { writeFileSync, readFileSync, mkdirSync } from 'fs';
+import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
@@ -330,7 +330,7 @@ ${example}
     <h2 class="label" id="h-portfolio">Uit het portfolio</h2>
     <div>
       <div class="thumbs">
-${p.thumbs.map(([f, cap, alt]) => `        <a href="/#werk"><img src="img/${f}-640.webp" srcset="img/${f}-640.webp 640w, img/${f}-1200.webp 1200w" sizes="(min-width: 1280px) 290px, (min-width: 861px) 23vw, (min-width: 641px) 31vw, 46vw" alt="${esc(alt)}" loading="lazy" decoding="async"><span>${cap}</span></a>`).join('\n')}
+${p.thumbs.map(([f, cap, alt]) => `        <a href="/portfolio#${f.split('-')[0]}"><img src="img/${f}-640.webp" srcset="img/${f}-640.webp 640w, img/${f}-1200.webp 1200w" sizes="(min-width: 1280px) 290px, (min-width: 861px) 23vw, (min-width: 641px) 31vw, 46vw" alt="${esc(alt)}" loading="lazy" decoding="async"><span>${cap}</span></a>`).join('\n')}
       </div>
       <p class="thumbs-more"><a class="ul" href="/#werk">Bekijk alle woningen in het portfolio</a></p>
     </div>
@@ -385,6 +385,42 @@ const PACKAGES = [
   { id: 'alles', name: 'Compleet', text: 'Alles uit Basis, plus video (liggend en staand) en een 360°-tour.', short: 'Basis plus video en een 360°-tour' },
   { id: 'fotos', name: 'Alleen foto’s', text: 'Interieur- en exterieurfoto’s, zelf nabewerkt en klaar voor Funda. Voor als je al een inmeter of plattegrond hebt.', short: 'Foto’s, zonder inmeten' },
 ];
+// Portfoliopagina: alle foto's per woning, in rijen. [nummer, bijschrift, alt]
+const PORTFOLIO = [
+  { k: 'schotersingel', name: 'Schotersingel 67E', place: 'Haarlem',
+    text: 'Woning in een herenhuis uit 1906, aan de singel. De ronde erker haalt het groen en het water naar binnen. Meer over mijn werk als [vastgoedfotograaf in Haarlem](/vastgoedfotograaf-haarlem).',
+    rows: [[[7, 'Woonkamer met ronde erker']], [[11, 'Uitzicht op groen en water'], [61, 'Voorgevel uit 1906']]] },
+  { k: 'tjalk', name: 'Tjalk', place: 'Amstelveen',
+    text: 'Vrijstaande villa met tuin. Buiten bij schemering en vanuit de lucht, binnen bij daglicht. De luchtfoto’s zijn gemaakt met een drone: zie [dronefotografie](/dronefotografie).',
+    rows: [[[45, 'Villa en tuin bij schemering']], [[43, 'Voorgevel bij schemering'], [1, 'Villa vanuit de lucht']], [[5, 'Eethoek met hoog plafond'], [6, 'Keuken aan de tuin'], [25, 'Slaapkamer']], [[15, 'Terras en tuin'], [47, 'Tuin vanuit de lucht']]] },
+  { k: 'valeriusterras', name: 'Valeriusterras', place: 'Amsterdam',
+    text: 'Appartementen in het nieuwbouwproject The One Floors, met veel hout en lichte kleuren. Lees ook hoe ik [nieuwbouw en modelwoningen](/nieuwbouw) fotografeer.',
+    rows: [[[7, 'Woonkeuken met kookeiland']], [[1, 'Woonkamer met houten trap'], [10, 'Woonkamer met visgraatvloer']], [[17, 'Keuken met bar'], [18, 'Uitzicht op het dakterras']], [[11, 'Slaapkamer met openslaande deuren'], [12, 'Vrijstaand bad'], [19, 'Voordeuren']]] },
+  { k: 'larikslaan', name: 'Larikslaan 33', place: 'Amsterdam',
+    text: 'Moderne villa aan het water. De buitenfoto’s zijn gemaakt bij schemering, met het licht binnen aan.',
+    rows: [[[1, 'Voorgevel bij schemering']], [[2, 'Slaapkamer met uitzicht op het water'], [3, 'Achtergevel en tuin']], [[4, 'Keuken met kookeiland'], [5, 'Trap en gang'], [6, 'Zicht op het trappenhuis']]] },
+  { k: 'egelantiersstraat', name: 'Egelantiersstraat', place: 'Jordaan, Amsterdam',
+    text: 'Pand in de Jordaan met een vide, een stalen trap en een binnenplaats. Meer over [woningfotografie in Amsterdam](/woningfotografie-amsterdam).',
+    rows: [[[3, 'Woonkamer met vide en stalen trap']], [[1, 'Zithoek onder de hoge ramen'], [5, 'Woonkamer met hangende haard']], [[13, 'Open keuken en eethoek'], [16, 'Keuken met kookeiland'], [17, 'Kookeiland met barkrukken']], [[29, 'Zitkamer aan de binnenplaats'], [33, 'Binnenplaats'], [43, 'Slaapkamer']]] },
+  { k: 'peppinghof', name: 'Peppinghof 24', place: 'Abcoude',
+    text: 'Woning met een open keuken onder een dakraam en deuren naar de tuin.',
+    rows: [[[1, 'Woonkeuken met dakraam']], [[2, 'Keuken met lang kookeiland'], [3, 'Woonkamer met tuindeuren']]] },
+  { k: 'deschulp', name: 'De Schulp 9', place: 'Amstelveen',
+    text: 'Moderne villa met een binnenzwembad. Meer over mijn werk als [vastgoedfotograaf in Amstelveen](/vastgoedfotograaf-amstelveen).',
+    rows: [[[3, 'Villa vanaf de straat']], [[1, 'Keuken met raam over de volle breedte'], [2, 'Binnenzwembad']]] },
+];
+const pnr = (k, n) => `${k}-${String(n).padStart(2, '0')}`;
+// maat uit de webp zelf (VP8, VP8L of VP8X)
+const maat = f => { const b = readFileSync(join(ROOT, 'img', `${f}-1200.webp`)), t = b.toString('latin1', 12, 16);
+  if (t === 'VP8X') return [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1];
+  if (t === 'VP8L') { const v = b.readUInt32LE(21); return [(v & 0x3fff) + 1, ((v >> 14) & 0x3fff) + 1]; }
+  return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff]; };
+const breedtes = f => [640, 1200, 1800].filter(w => existsSync(join(ROOT, 'img', `${f}-${w}.webp`)));
+const galRij = (w, rij) => {
+  const fs = rij.map(([n, cap]) => { const f = pnr(w.k, n), [b, h] = maat(f); return { f, cap, b, h, r: b / h }; });
+  const som = fs.reduce((t, x) => t + x.r, 0);
+  return `      <div class="gr">${fs.map(x => { const d = x.r / som; return `<figure style="flex:${x.r.toFixed(3)} 1 0"><img src="img/${x.f}-1200.webp" srcset="${breedtes(x.f).map(q => `img/${x.f}-${q}.webp ${q}w`).join(', ')}" sizes="(min-width: 1280px) ${Math.round(890 * d)}px, (min-width: 861px) ${Math.round(72 * d)}vw, (min-width: 641px) ${Math.round(94 * d)}vw, 92vw" width="${x.b}" height="${x.h}" alt="${esc(`${x.cap}, ${w.name} in ${w.place}`)}" loading="lazy" decoding="async"><figcaption>${x.cap}</figcaption></figure>`; }).join('')}</div>`;
+};
 const GOOGLE = 'https://www.google.com/maps?cid=1004552734545615995';
 // zelfde reviews als op de homepage; niets toevoegen zonder bevestiging van Freek
 const REVIEWS = [
@@ -444,6 +480,19 @@ const PAGES2 = [
         ['Hoe maak ik mijn woning klaar voor de foto’s?', 'Ruim op, maak de ramen schoon en laat het licht binnen. In de [checklist voor verkopers](/woning-klaarmaken-voor-fotos) staat per ruimte wat je kunt doen.'],
         ['Hoe snel heb ik alles?', 'Binnen 3 werkdagen na de opname, ook het meetrapport.']] },
       { kind: 'places', id: 'buurt', label: 'Ook in de buurt' },
+      { kind: 'services', id: 'diensten', label: 'Diensten' },
+    ],
+  },
+  {
+    slug: 'portfolio', crumb: 'Portfolio',
+    title: 'Portfolio vastgoedfotografie · 7 woningen | Freek Wennekers',
+    description: 'Voorbeelden van vastgoedfotografie: veertig foto’s van zeven woningen in Haarlem, Amsterdam, Amstelveen en Abcoude, van herenhuis tot nieuwbouw en villa.',
+    h1: 'Portfolio: zeven woningen, van herenhuis tot villa.',
+    lead: 'Veertig foto’s van woningen in Haarlem, Amsterdam, Amstelveen en Abcoude: interieur, exterieur, schemering en luchtfoto’s. Ik fotografeer en bewerk elke woning zelf.',
+    facts: ['Ruim 2.400 woningen gefotografeerd', 'Eén vaste fotograaf en stijl', 'Echte foto’s, kloppende maten'],
+    gallery: true,
+    sections: [
+      { kind: 'gallery', id: 'woningen' },
       { kind: 'services', id: 'diensten', label: 'Diensten' },
     ],
   },
@@ -753,6 +802,12 @@ const CSS2 = `
 .packs h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
 .packs p{font-size:15px;color:var(--ink-2);text-wrap:pretty}
 .packs a{margin-top:auto;padding-top:8px;font-size:15px;font-weight:500;justify-self:start;align-self:flex-start}
+.label small{display:block;margin-top:4px;font-size:inherit;font-weight:400;color:var(--ink-3)}
+.gal{display:grid;gap:var(--gap);scroll-margin-top:100px}.gal .intro{margin-bottom:6px}
+.gr{display:flex;align-items:flex-start;gap:var(--gap)}.gr figure{min-width:0;margin:0}
+.gr img{display:block;width:100%;height:auto;border-radius:6px;background:var(--bg-2)}
+.gr figcaption{margin-top:8px;font-size:14px;line-height:1.35;color:var(--ink-3);text-wrap:pretty}
+@media (max-width:640px){.gr{flex-direction:column}.gr figure{flex:none!important;width:100%}}
 .rvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px var(--gap)}
 .rvs figure,.rvs blockquote{margin:0}.rvs figure{display:grid;align-content:start;gap:14px}.rvs figure:first-child{grid-column:1/-1}
 .rvs blockquote p{font-size:clamp(17px,1.35vw,20px);line-height:1.45;letter-spacing:-.01em;text-wrap:pretty}
@@ -913,11 +968,15 @@ ${s.paras.map(t => `      <p>${md(t)}</p>`).join('\n')}
 ${s.qa.map(([q, a]) => `      <div><h3>${q}</h3><p>${md(a)}</p></div>`).join('\n')}
     </div>`);
     case 'projects': return section(s.id, s.label, `    <ul class="projs">
-${s.items.map(([f, alt, name, where, t]) => `      <li><a href="/#werk"><div class="im"><img src="img/${f}-640.webp" srcset="img/${f}-640.webp 640w, img/${f}-1200.webp 1200w" sizes="(min-width: 1280px) 290px, (min-width: 861px) 23vw, (min-width: 641px) 31vw, 100vw" alt="${esc(alt)}" loading="lazy" decoding="async"></div><h3>${name}</h3><p class="pl">${where}</p><p>${t}</p></a></li>`).join('\n')}
+${s.items.map(([f, alt, name, where, t]) => `      <li><a href="/portfolio#${f.split('-')[0]}"><div class="im"><img src="img/${f}-640.webp" srcset="img/${f}-640.webp 640w, img/${f}-1200.webp 1200w" sizes="(min-width: 1280px) 290px, (min-width: 861px) 23vw, (min-width: 641px) 31vw, 100vw" alt="${esc(alt)}" loading="lazy" decoding="async"></div><h3>${name}</h3><p class="pl">${where}</p><p>${t}</p></a></li>`).join('\n')}
     </ul>`);
     case 'packs': return section(s.id, s.label, `    <ul class="packs">
 ${PACKAGES.map(k => `      <li><h3>${k.name}</h3><p>${k.text}</p><a class="ul" href="/boeken?pakket=${k.id}">Boek ${k.name}</a></li>`).join('\n')}
     </ul>`);
+    case 'gallery': return PORTFOLIO.map(w => section(w.k, `${w.name}<small>${w.place}</small>`, `    <div class="gal" id="${w.k}">
+      <p class="intro">${md(w.text)}</p>
+${w.rows.map(r => galRij(w, r)).join('\n')}
+    </div>`)).join('');
     case 'reviews': return section(s.id, s.label, `    <div class="rvs">
 ${REVIEWS.map(([t, n, w]) => `      <figure><blockquote><p>“${t}”</p></blockquote><figcaption><b>${n}</b><span>${w}</span></figcaption></figure>`).join('\n')}
       <p class="after">Gemiddeld 5,0 op <a class="ul" href="${GOOGLE}" target="_blank" rel="noopener">Google</a>.</p>
@@ -1007,7 +1066,7 @@ ${[8, 10, 12, 14, 16, 18].map(u => `              <text class="z-u${u % 4 ? ' z-
 function page2(p) {
   const url = `${SITE}/${p.slug}`, B = `${SITE}/#bedrijf`;
   const heroUrl = p.hero ? `${SITE}/img/${p.hero[0]}-1800.webp` : null;
-  const ogUrl = p.hero ? `${SITE}/og/${p.slug}.jpg` : `${SITE}/og.jpg`;
+  const ogUrl = p.hero || p.gallery ? `${SITE}/og/${p.slug}.jpg` : `${SITE}/og.jpg`;
   const faq = p.sections.filter(s => s.kind === 'faq').flatMap(s => s.qa);
   const graph = [
     { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: 'nl-NL',
@@ -1022,6 +1081,12 @@ function page2(p) {
       ...(heroUrl ? { image: heroUrl } : {}), provider: { '@id': B }, areaServed: p.place ? { '@type': p.place.type, name: p.place.name } : AREAS.map(([t, n]) => ({ '@type': t, name: n })),
       hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Pakketten', itemListElement: PACKAGES.map(k => ({
         '@type': 'Offer', itemOffered: { '@type': 'Service', name: k.name, description: k.text }, url: `${SITE}/boeken?pakket=${k.id}` })) } });
+  }
+  if (p.gallery) {
+    graph.push({ '@type': 'ImageGallery', '@id': `${url}#galerij`, url, name: 'Portfolio vastgoedfotografie', inLanguage: 'nl-NL', creator: { '@id': B },
+      image: PORTFOLIO.flatMap(w => w.rows.flat().map(([n, cap]) => { const f = pnr(w.k, n); return { '@type': 'ImageObject',
+        contentUrl: `${SITE}/img/${f}-${Math.max(...breedtes(f))}.webp`, name: `${cap}, ${w.name} in ${w.place}`, creditText: 'Freek Wennekers', copyrightNotice: '© Freek Wennekers',
+        creator: { '@type': 'Person', name: 'Freek Wennekers' }, contentLocation: { '@type': 'Place', name: `${w.name}, ${w.place}` } }; })) });
   }
   if (faq.length) {
     graph.push({ '@type': 'FAQPage', '@id': `${url}#vragen`, url, inLanguage: 'nl-NL', mainEntity: faq.map(([q, a]) => ({
