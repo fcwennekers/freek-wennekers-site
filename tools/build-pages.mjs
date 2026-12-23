@@ -466,6 +466,7 @@ const PAGES2 = [
       { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
         ['Hoe snel lever je op?', 'Binnen 3 werkdagen na de opname, ook het meetrapport. Alles komt tegelijk, in één downloadlink met vaste mapnamen.'],
         ['Moet ik zelf bij de opname zijn?', 'Nee. Ik plan de afspraak direct met de verkoper. Met de sleutelservice haal ik de sleutel op en breng ik hem terug.'],
+        ['Hoe bereidt de verkoper zich voor?', 'Stuur de checklist [woning klaarmaken voor de foto’s](/woning-klaarmaken-voor-fotos) door. Daarop staat per ruimte wat er klaar moet zijn.'],
         ['In welke plaatsen werk je?', 'Vanuit Haarlem werk ik in Haarlem, Heemstede, Bloemendaal, Zandvoort, Velsen, Haarlemmermeer, Amsterdam, Amstelveen en Abcoude.'],
         ['Kan de plattegrond los op Funda?', 'Ja. Je krijgt de 2D- en 3D-plattegronden als losse bestanden, zodat ze niet tussen de foto’s staan. Bij [hoger op Funda](/hoger-op-funda) lees je waarom dat telt.']] },
       { kind: 'services', id: 'diensten', label: 'Diensten' },
@@ -607,6 +608,41 @@ const PAGES2 = [
         ['Kan er in Amstelveen een drone vliegen?', 'Amstelveen ligt dicht bij Schiphol. Daar gelden strenge regels voor drones, dus per adres bekijk ik vooraf wat er mogelijk is.'],
         ['Hoe snel heb ik alles?', 'Binnen 3 werkdagen na de opname, ook het meetrapport.']] },
       { kind: 'places', id: 'buurt', label: 'Ook in de buurt' },
+      { kind: 'services', id: 'diensten', label: 'Diensten' },
+    ],
+  },
+  {
+    slug: 'woning-klaarmaken-voor-fotos', crumb: 'Woning klaarmaken',
+    title: 'Woning klaarmaken voor de foto’s: checklist | Freek Wennekers',
+    description: 'Checklist voor verkopers: zo maak je je huis klaar voor de fotograaf. Per ruimte, voor buiten, en waar je op let bij video, 360°-tour en inmeten.',
+    h1: 'Je woning klaarmaken voor de foto’s: de checklist.',
+    lead: 'Komt de fotograaf langs voor de verkoop van je huis? Met deze lijst staat alles klaar. Je hoeft niet te verbouwen: opruimen, schoonmaken en licht binnenlaten doen het meeste.',
+    hero: ['schotersingel-07', 'Opgeruimde woonkamer met ronde erker aan de Schotersingel in Haarlem'],
+    sections: [
+      { kind: 'list', id: 'overal', label: 'In elke ruimte', items: [
+        'Ruim op wat je niet elke dag nodig hebt. Hoe minder er staat, hoe groter de ruimte lijkt.',
+        'Haal weg wat je liever niet online ziet: familiefoto’s, post, agenda’s en medicijnen.',
+        'Maak de ramen schoon en doe gordijnen en jaloezieën open.',
+        'Controleer of alle lampen werken.',
+        'Berg snoeren, wasrekken, prullenbakken en speelgoed op.'] },
+      { kind: 'list', id: 'ruimtes', label: 'Per ruimte', items: [
+        'Woonkamer: kussens recht, tafel leeg, hooguit een plant of een paar boeken.',
+        'Keuken: aanrecht leeg, vaatwasser dicht, theedoeken en magneten weg.',
+        'Badkamer: douchespullen en tandenborstels uit het zicht, schone handdoeken, wc-bril dicht.',
+        'Slaapkamer: bed strak opgemaakt, nachtkastjes leeg, niets onder het bed dat je ziet.',
+        'Hal: jassen en schoenen weg.'] },
+      { kind: 'list', id: 'buiten', label: 'Buiten', items: [
+        'Zet auto’s, fietsen en containers uit het zicht, ook voor de deur.',
+        'Maai het gras en veeg het terras en het pad.',
+        'Zet tuinmeubels netjes neer en berg tuinslang en gereedschap op.'] },
+      { kind: 'text', id: 'meer', label: 'Bij video, 360°-tour en inmeten', paras: [
+        'Bij een [360°-tour](/360-graden-tour) is de hele ruimte te zien, dus ook de hoek achter de deur. Verplaats spullen daarom niet van de ene kamer naar de andere, maar zet ze in een kast, de berging of de auto.',
+        'Wordt de woning ook [ingemeten](/nen-2580-meetrapport)? Zorg dan dat elke ruimte bereikbaar is, ook de zolder, de kelder en de berging, en leg de sleutels klaar.'] },
+      { kind: 'faq', id: 'weten', label: 'Goed om te weten', qa: [
+        ['Moet mijn huis leeg zijn voor de foto’s?', 'Nee. Een bewoond huis mag er bewoond uitzien. Het gaat erom dat de ruimte opvalt, en niet de spullen.'],
+        ['Wat doe ik met huisdieren?', 'Laat ze tijdens de opname bij voorkeur ergens anders. Berg ook manden en voerbakken op.'],
+        ['Worden rommel of gebreken weggewerkt?', 'Nee. Licht, kleur en lijnen bewerk ik, maar aan de woning zelf verander ik niets. Wat er staat, komt op de foto.'],
+        ['Wanneer zijn de foto’s klaar?', 'Binnen 3 werkdagen na de opname. Ze gaan met de rest van het materiaal in één downloadlink naar wie de opname heeft geboekt.']] },
       { kind: 'services', id: 'diensten', label: 'Diensten' },
     ],
   },
